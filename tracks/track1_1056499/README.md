@@ -32,15 +32,17 @@ Targets are the DINOv2-giant embeddings supplied by the kit; we compute no targe
 The original device map and concept-index array are excluded from this review copy. Obtain the matching concept-index table privately and set `IMG_CONCEPT`. Set `THINGS2_MAP` to the original map for the submitted setup, or omit it to refit. The audit measured a lower score after refitting; see the table below. The runnable entry point is `configs/commands.sh`.
 
 
-The commands below are also in `configs/commands.sh`. Run them from this folder, in the training environment
-(`environment/README.md`), after the competition kit has downloaded both studies.
+Run the command script from this folder after setting up the [training environment](environment/README.md) and using the kit to download both studies. The individual steps below document what the script does.
 
 ```bash
-export KIT=/path/to/2026-competition      # checkout of the competition kit
-export ARR=/path/to/arrays                # output of dump_arrays.py, about 40 GB
-DATA=/path/to/data                        # training data folder
-MODELS=/path/to/models                    # checkpoints of the six members
-export CUDA_DEVICE_ORDER=PCI_BUS_ID PYTHONNOUSERSITE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True OMP_NUM_THREADS=4
+export KIT=/path/to/2026-competition
+export ARR=/path/to/arrays                 # Preprocessed arrays, about 40 GB
+export DATA=/path/to/data                  # Training data folder
+export MODELS=/path/to/models              # Output checkpoint folder
+export IMG_CONCEPT=/path/to/img_concept.npy
+# Optional: use the original audit map. Leave unset to refit.
+# export THINGS2_MAP=/path/to/things2_map_all.npz
+bash configs/commands.sh
 ```
 
 ### 1. Data preparation
@@ -74,6 +76,8 @@ python dg_train_t2s.py --backbone reve --hp rep=3,lr_enc=0.0003,$T2 --epochs 6 -
 python dg_train_t2s.py --backbone reve --hp rep=3,lr_enc=0.0001,unnorm=1,$T2 --epochs 6 --bs 512 $COMMON
 cd ../..
 ```
+
+The shipped solver loads every entry in its configuration. The historical `JM-Ens3` string in the submission file is preserved for byte-level comparison. The submitted composition was the six members above.
 
 The first run of a REVE member downloads `brain-bzh/reve-base` from Hugging Face.
 
@@ -139,7 +143,7 @@ Logs are available on request.
 "Top-5" is the official `top5_acc_subject_agg` on the public `stim_test` split (20 participants x 200 images); these participants
 are part of the training set, so the number is a consistency check, not a generalisation estimate.
 
-Run A uses the submitted map `artifacts/things2_map_all.npz`. Run B refits the map with `t2_align.py`.
+Run A uses the submitted device map from the original audit package. Run B refits the map with `t2_align.py`.
 
 | | Submitted | Run A (submitted map) | Run B (refitted map) |
 |---|---|---|---|
