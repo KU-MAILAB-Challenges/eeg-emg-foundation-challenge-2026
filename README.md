@@ -3,7 +3,7 @@
 **Best all-round performance** · Yneuro cross-track team award  
 **NeurIPS 2026 Competition Track** · Brain and Body Workshop
 
-[Official challenge](https://neural-interfaces26.github.io/) · [Tracks](https://neural-interfaces26.github.io/tracks.html) · [Awards](https://neural-interfaces26.github.io/awards.html) · [Competition kit](https://github.com/neural-interfaces26/2026-competition) · [2025 team page](https://github.com/NeurIPS-2025-EEG-Foundation-Challenge)
+[Official challenge](https://neural-interfaces26.github.io/) · [Tracks](https://neural-interfaces26.github.io/tracks.html) · [Awards](https://neural-interfaces26.github.io/awards.html) · [Competition kit](https://github.com/neural-interfaces26/2026-competition) · [2025 private team entry](https://github.com/KU-MAILAB-Challenges/eeg-foundation-challenge-2025)
 
 The team entered all three EEG tracks. The official awards page lists **Alljoined**, **Meta Brain & AI**, and **Muse** as their respective prize sponsors. **Yneuro** sponsored the cross-track award.
 
@@ -49,4 +49,5 @@ Jun-Mo Kim · WooHyuk Choi · Yebin Choi · Chang-Min Lee
 ## Citation
 
 Cite [Neural Interfaces 2026](https://neural-interfaces26.github.io/) and the original data and models listed in each track’s manifest. Cite this repository for the team implementation once a release version is available.
+
 
