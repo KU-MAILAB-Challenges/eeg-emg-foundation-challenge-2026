@@ -1,12 +1,6 @@
 # EEG/EMG Foundation Challenge 2026
 
-**KU_MAILAB · Korea University MAI Lab · NeurIPS 2026 Competition Track**
-
-<p align="center">
-  <a href="https://neural-interfaces26.github.io/prizes"><img src="assets/ku-mailab-award.svg" width="760" alt="Best all-round performance, Yneuro cross-track team award. KU_MAILAB ranked 5th in EEG-to-Image, 13th in BCI Decoding, and 12th in Sleep Onset Detection."></a>
-</p>
-
-KU_MAILAB won **Yneuro’s Best all-round performance** cross-track team award and competed in all three EEG tracks. The award and ranks are recorded in the organizer-issued winner’s certificate.
+<a href="https://neural-interfaces26.github.io/prizes"><img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/neurips-2026.svg" width="1000" alt="NeurIPS 2026: KU_MAILAB won Yneuro’s Best all-round performance award, placing 5th in EEG-to-Image, 13th in BCI Decoding, and 12th in Sleep Onset Detection."></a>
 
 [Official challenge](https://neural-interfaces26.github.io/) · [Tracks and data](https://neural-interfaces26.github.io/tracks) · [Awards](https://neural-interfaces26.github.io/prizes) · [Competition kit](https://github.com/neural-interfaces26/2026-competition) · [2025 team repository](https://github.com/KU-MAILAB-Challenges/eeg-foundation-challenge-2025)
 
@@ -32,16 +26,11 @@ Each track has its own source, configurations, environment requirements and a ma
 
 This weight-free release has been checked for Python and Bash syntax and configuration parsing. Synthetic CPU checks also exercised the CogCap encoder, Track 2 posterior operations, and a sleep-onset model. The end-to-end training and sealed evaluations have not been repeated from this checkout.
 
-<details>
-<summary><strong>Official challenge artwork, hosts and prize sponsors</strong></summary>
+## Challenge organizers and sponsors
 
-<a href="https://neural-interfaces26.github.io/"><img src="https://neural-interfaces26.github.io/assets/img/brand/hero-trophy.webp" width="550" alt="Official EEG/EMG Foundation Challenge 2026 artwork"></a>
+<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/2026-partners.svg" width="1000" alt="Challenge hosts: Yneuro, Inria and UC San Diego. EEG track prize sponsors: Alljoined, Meta FAIR Brain &amp; AI and Muse.">
 
-**Challenge hosts** · [Yneuro, Inria, and UC San Diego](https://neural-interfaces26.github.io/organizers)
-
-**EEG track prize sponsors** · [Alljoined, Meta FAIR Brain & AI, and Muse](https://neural-interfaces26.github.io/prizes)
-
-</details>
+[Organizer credits](https://neural-interfaces26.github.io/organizers) · [Prize sponsors and award details](https://neural-interfaces26.github.io/prizes)
 
 ## Team
 
