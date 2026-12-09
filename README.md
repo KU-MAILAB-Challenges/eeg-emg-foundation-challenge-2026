@@ -1,39 +1,44 @@
 # KU_MAILAB · EEG/EMG Foundation Challenge 2026
 
-**Best All-Round Performance** · Yneuro cross-track team award  
-NeurIPS 2026 Competition Track · Brain and Body Workshop
+**Best all-round performance** · Yneuro cross-track team award  
+**NeurIPS 2026 Competition Track** · Brain and Body Workshop
 
-[Official challenge](https://neural-interfaces26.github.io/) · [Tracks and data](https://neural-interfaces26.github.io/tracks) · [Competition benchmarks](https://github.com/neural-interfaces26/2026-competition)
+[Official challenge](https://neural-interfaces26.github.io/) · [Tracks](https://neural-interfaces26.github.io/tracks.html) · [Awards](https://neural-interfaces26.github.io/awards.html) · [Competition kit](https://github.com/neural-interfaces26/2026-competition) · [2025 team page](https://github.com/NeurIPS-2025-EEG-Foundation-Challenge)
 
-## Team results
-
-The challenge evaluated whether biosignal models generalize to new participants, sessions, or stimuli. KU_MAILAB competed in three tracks.
-
-| Track | Public reference dataset | Task | Team rank |
-| --- | --- | --- | ---: |
-| **01 · EEG-to-Image** | [Alljoined-1.6M](https://neural-interfaces26.github.io/tracks) | Rank candidate images from an EEG epoch. The final evaluation held out both participants and images. | **5th** |
-| **02 · BCI Decoding** | [PROTEUS BCI Bordeaux](https://nemar.org/dataexplorer/detail?dataset_id=nm000290) | Decode motor imagery, mental subtraction, or word generation across later sessions and unseen participants. | **13th** |
-| **03 · Sleep Onset Detection** | [Muse Sleep-Onset EEG](https://nemar.org/dataexplorer/detail?dataset_id=nm000287) | Estimate the time remaining to first N2 sleep from continuous wearable EEG. | **12th** |
-
-The datasets above describe the public reference for each task. The team’s training inputs and submission settings will be documented with the methods.
-
-### Official task illustrations
+The team entered all three EEG tracks. The official awards page lists **Alljoined**, **Meta Brain & AI**, and **Muse** as their respective prize sponsors. **Yneuro** sponsored the cross-track award.
 
 <p align="center">
   <a href="https://neural-interfaces26.github.io/tracks"><img src="https://neural-interfaces26.github.io/assets/img/figures/eeg-to-img.png" width="300" alt="Official challenge illustration of image retrieval from EEG."></a>
   <a href="https://neural-interfaces26.github.io/tracks"><img src="https://neural-interfaces26.github.io/assets/img/figures/bci-track.png" width="300" alt="Official challenge illustration of EEG command decoding across sessions."></a>
 </p>
 
-*Concept diagrams from the official challenge site. The table above summarizes the sealed evaluation tasks.*
+## Results
 
-## Team methods and code
+| Track | Evaluation task and public data | Rank | Submission | Recorded score |
+| --- | --- | ---: | ---: | --- |
+| 1 · EEG-to-Image | Image retrieval from EEG. Alljoined-1.6M, with THINGS-EEG2 as additional training data. | **5th** | 1056499 | 0.518 top-5 on the public stimulus test |
+| 2 · BCI Decoding | Decode motor imagery, mental subtraction and word generation across sessions or participants. PROTEUS. | **13th** | 1063077 | 75.74% cell-mean balanced accuracy, local replay |
+| 3 · Sleep Onset Detection | Estimate time to first N2 sleep from streaming EEG. Muse Sleep-Onset EEG. | **12th** | 1063496 | 32.07 weighted balanced MAE, sealed evaluation |
 
-We’re preparing the implementation, configurations, and run instructions for the team submissions.
+Ranks and the cross-track award are documented in the organizer-issued winner’s certificate. The score column uses three distinct evaluation splits. The winner’s certificate records the ranks, while the track audit documents the numerical scores and their settings.
 
-<!-- Add verified track-specific model descriptions and source folders here. Match the submitted configurations before documenting reproduction commands. Keep the original audit materials separately preserved. -->
+## Methods
 
-## Workshop materials
+- **Track 1.** One CogCap, one SRT and four REVE members map EEG to the competition’s DINOv2 image embedding space. Inference pools L2-normalized predictions. A device-alignment map is used for extra training data from THINGS-EEG2.
+- **Track 2.** A 79-member base ensemble uses two causal alignment pipelines, label-free session adaptation, routing, and participant-specific experts. The extension adds FBCNetLF, path-signature features, RawHead v2, and a relabel gate.
+- **Track 3.** Twelve models estimate a distribution over time remaining until sleep onset. The ensemble combines nine distribution heads, two window models and one sequence model, with metric-aware readout and calibration.
 
-Workshop slides and video links will be added here when available.
+## Code preparation
 
-<!-- Add the team-approved workshop slides, video, and credit information here. -->
+The private code review covers training, configuration and run instructions for all three tracks. Data and weights are excluded. Workshop material will be linked after team review.
+
+## Team
+
+Jun-Mo Kim · WooHyuk Choi · Yebin Choi · Chang-Min Lee
+
+<!-- Team review: confirm and add the two remaining contributors and their preferred name spellings. -->
+<!-- Team review: add the 2025 repository link and workshop materials after approval. -->
+
+## Citation
+
+Cite [Neural Interfaces 2026](https://neural-interfaces26.github.io/) and the original data and models listed in each track’s manifest. Cite this repository for the team implementation once a release version is available.
