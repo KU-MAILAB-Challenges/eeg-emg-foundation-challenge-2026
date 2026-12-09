@@ -75,7 +75,7 @@ Reasons for these steps:
 | `environment/env.sh` | environment variables for the commands below |
 | `manifest.csv` | datasets, splits, third-party models and code; our caches, checkpoints, exported GSSC weights, correction table, the submitted zip and the checkpoint folder. The column `sha256` gives the checksum of every checkpoint, of the exported GSSC weights, of the correction table and of the submitted zip; their paths in the column `file` are relative to `track03_artifacts/` |
 
-The checkpoints are in the folder `track03_artifacts/` (1.9 GB). It contains the `runs/` and `work/` folders of a work root: the checkpoints and stored predictions of all 89 network training runs, the nine heads with the correction table written in, the sequence member and its feature tables, the out-of-fold predictions, the correction table and the exported GSSC weights. It also contains the submitted zip and `SHA256SUMS.txt`, the sha256 checksums of all checkpoints and other files in it.
+The original audit package included a 1.9 GB `track03_artifacts/` directory. This repository keeps the source, configurations and artifact checksums. Use section 3.4 to retrain and regenerate the tables. The optional checkpoint-based rebuild in section 3.5 requires access to the original audit artifacts.
 
 | Step | Files in `src/`, in the order they are used |
 |---|---|
@@ -113,7 +113,7 @@ source environment/env.sh      # in this folder: sets T3_SRC and PYTHONPATH, 4 t
 cd $T3_ROOT                    # the commands below are run from the work root
 ```
 
-In a new shell, activate the environment, export `T3_ROOT` and source `env.sh` again. Disk space: 1.1 GB for the raw Muse data, about 4.6 GB for the caches and the downloaded PSG parts, and about 2 GB for the outputs of the whole pipeline; for 3.5, a copy of `track03_artifacts/` needs 1.9 GB.
+In a new shell, activate the environment, export `T3_ROOT` and source `env.sh` again. Disk space: 1.1 GB for the raw Muse data, about 4.6 GB for the caches and the downloaded PSG parts, and about 2 GB for the outputs of the whole pipeline; for 3.5, the original audit artifact directory needs 1.9 GB.
 
 ### 3.3 Data preparation (CPU)
 
@@ -159,18 +159,18 @@ python $T3_SRC/gssc_port.py
 python $T3_SRC/submit.py --graph --pool --share --as c16_pdl --w 0.35,0.35,0.35,0.35,0.35,0.35,0.3,0.3,0.3,1,1 --seq runs/seqgd_all/seq.pt:0.5 runs/pdnexc16_all runs/pdspc16_all runs/pdtcc16_all runs/imdrwnexc16_all runs/imdrwspc16_all runs/imdrwtcc16_all runs/lt5nexc16_all runs/lt5spc16_all runs/lt5tcc16_all runs/wwd8cw_all runs/wwd8at_all
 ```
 
-To train only the models in the zip (7.9 GPU-hours), run these jobs of the list by hand, in file order: the five stage-0 jobs, the 14 network jobs `*_all` and the jobs of the sequence member (`gsscfeat`, `meas`, `seqgd_all`). Then copy the correction table from the checkpoint folder (`cp $T3_SRC/../track03_artifacts/work/tables/rd_prior_final_c16.npz $T3_ROOT/work/tables/`) and run the nine `mkc16*` jobs, `gssc_port` and `zip_c16`.
+To train only the models in the zip (7.9 GPU-hours), run these jobs of the list by hand, in file order: the five stage-0 jobs, the 14 network jobs `*_all` and the jobs of the sequence member (`gsscfeat`, `meas`, `seqgd_all`). This shorter route also requires the original correction table. If you have the audit artifacts, copy `work/tables/rd_prior_final_c16.npz` from that directory to `$T3_ROOT/work/tables/`. Otherwise run the full job list to fit the table from out-of-fold predictions. Then run the nine `mkc16*` jobs, `gssc_port` and `zip_c16`.
 
 Flags of `submit.py`: `--pool` averages the members' log posteriors with the weights `--w` and reads the pooled posterior once; `--share` computes an encoder shared by several members only once; `--graph` replays the per-window computation of a stream as a CUDA graph when run on a GPU (same values up to float32 rounding); `--seq file:weight` adds the sequence member to the pool.
 
 The last line of a network training log, `[done] … W-bMAE val … · test … · MACRO …`, gives the score on unseen participants, on seen participants and their mean, on complete recordings (stage 0: of the official split). Runs with `--fold all` train on every public recording, so their scores are in-sample.
 
-### 3.5 Rebuilding the zip from the provided checkpoints (no training)
+### 3.5 Optional rebuild with the original audit checkpoints
 
-Use a new work root, because the copy overwrites files in `runs/` and `work/`. After 3.1, 3.2 and the Muse part of 3.3 (`data/muse.npz`):
+With access to the original audit artifact directory, set `T3_AUDIT_ARTIFACTS` to its absolute path. Use a new work root to protect existing runs. After 3.1, 3.2 and the Muse part of 3.3 (`data/muse.npz`):
 
 ```bash
-cp -a $T3_SRC/../track03_artifacts/. $T3_ROOT/                              # runs/, work/ and the submitted zip
+cp -a "${T3_AUDIT_ARTIFACTS:?Set the original audit artifact path}/." "$T3_ROOT/"  # runs/, work/ and submitted zip
 cd $T3_ROOT && mkdir stored && mv runs/*c16_all stored/                     # mk_mx.py does not overwrite existing heads
 grep -E '^(table_c16|mkc16|gssc_port|zip_c16)' $T3_SRC/../configs/jobs_all.txt | cut -d'|' -f4- | sed "s#{SRC}#$T3_SRC#" > rebuild.sh
 bash -e rebuild.sh                                                          # writes submissions/c16_pdl.zip
@@ -180,7 +180,7 @@ cmp rebuilt/weights.pt submitted/weights.pt && echo identical               # we
 
 The 12 commands in `rebuild.sh` also run without a GPU (30–45 minutes per `mkc16*` job with 4 CPU threads). The last one packs the zip and runs the official streaming check (about two hours on CPU). Do not start the queue in this work root: it would train everything again and overwrite the checkpoints.
 
-The rebuilt `weights.pt` is byte-identical to the one in the submitted zip. It holds all weights of the submission: the nine heads with the correction table written in, the two window models, the sequence member and the GSSC weights. Only the comments, docstrings and messages of `submission.py` differ, so the zip as a whole differs.
+In the original audit, the rebuilt `weights.pt` matched the one in the submitted zip byte for byte. It holds all weights of the submission: the nine heads with the correction table written in, the two window models, the sequence member and the GSSC weights. Only the comments, docstrings and messages of `submission.py` differ, so the zip as a whole differs.
 
 ## 4. Hardware and runtime
 
