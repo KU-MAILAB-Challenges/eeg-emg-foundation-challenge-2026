@@ -1,0 +1,70 @@
+{
+ "round": "all",
+ "n_train": 2655,
+ "n_train_people": 10,
+ "n_train_sessions": 14,
+ "n_test": 2655,
+ "test_sessions": 14,
+ "members": [
+  "sg-w-x-4-3-t.ea.lr",
+  "sg-w-x-6-3-t.ea.lr",
+  "sg-th-x-8-2-t.ea.lr",
+  "sg-w-x-8-2-t.ea.lr"
+ ],
+ "vote": 0.5,
+ "recipe": "scripts/g_scan.py build_one (imported)",
+ "python": "3.13.3",
+ "numpy": "2.5.2",
+ "sklearn": "1.9.1",
+ "prior_shape": [
+  41,
+  41
+ ],
+ "fits": {
+  "sg-w-x-4-3-t.ea.lr": {
+   "d": 155,
+   "C": 0.001,
+   "cv": 0.4202116669239175,
+   "finite_train": true,
+   "finite_test_stream": true,
+   "n_iter": [
+    9
+   ],
+   "seconds": 12.2
+  },
+  "sg-w-x-6-3-t.ea.lr": {
+   "d": 399,
+   "C": 0.001,
+   "cv": 0.422227361981712,
+   "finite_train": true,
+   "finite_test_stream": true,
+   "n_iter": [
+    9
+   ],
+   "seconds": 25.5
+  },
+  "sg-th-x-8-2-t.ea.lr": {
+   "d": 90,
+   "C": 0.01,
+   "cv": 0.39795907735137664,
+   "finite_train": true,
+   "finite_test_stream": true,
+   "n_iter": [
+    14
+   ],
+   "seconds": 5.1
+  },
+  "sg-w-x-8-2-t.ea.lr": {
+   "d": 90,
+   "C": 0.001,
+   "cv": 0.4213072011303593,
+   "finite_train": true,
+   "finite_test_stream": true,
+   "n_iter": [
+    6
+   ],
+   "seconds": 7.5
+  }
+ },
+ "seconds": 53.9
+}

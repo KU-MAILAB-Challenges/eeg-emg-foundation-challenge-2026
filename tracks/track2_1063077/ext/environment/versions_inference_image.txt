@@ -1,0 +1,2 @@
+python 3.12.15
+torch 2.14.1+cu130 cuda 13.0 cudnn 92400

@@ -1,0 +1,93 @@
+{
+ "submission": "c16_pdl_ready.zip",
+ "pooling": "weighted mean of the members' log posteriors over 121 bins (weights divided by their sum, 5.5), then one reading step: weighted median",
+ "members": [
+  {
+   "run": "pdnexc16_all",
+   "from": "pdnex_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "EEGNeX",
+   "weight": 0.35
+  },
+  {
+   "run": "pdspc16_all",
+   "from": "pdsp_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "SPaRCNet",
+   "weight": 0.35
+  },
+  {
+   "run": "pdtcc16_all",
+   "from": "pdtc_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "TCFormer",
+   "weight": 0.35
+  },
+  {
+   "run": "imdrwnexc16_all",
+   "from": "imdrwnex_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "EEGNeX",
+   "weight": 0.35
+  },
+  {
+   "run": "imdrwspc16_all",
+   "from": "imdrwsp_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "SPaRCNet",
+   "weight": 0.35
+  },
+  {
+   "run": "imdrwtcc16_all",
+   "from": "imdrwtc_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "TCFormer",
+   "weight": 0.35
+  },
+  {
+   "run": "lt5nexc16_all",
+   "from": "lt5nex_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "EEGNeX",
+   "weight": 0.3
+  },
+  {
+   "run": "lt5spc16_all",
+   "from": "lt5sp_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "SPaRCNet",
+   "weight": 0.3
+  },
+  {
+   "run": "lt5tcc16_all",
+   "from": "lt5tc_all",
+   "kind": "context head on frozen encoder",
+   "encoder": "TCFormer",
+   "weight": 0.3
+  },
+  {
+   "run": "wwd8cw_all",
+   "kind": "window model",
+   "encoder": "ContraWR",
+   "weight": 1.0
+  },
+  {
+   "run": "wwd8at_all",
+   "kind": "window model",
+   "encoder": "AttnSleep",
+   "weight": 1.0
+  },
+  {
+   "run": "seqgd_all",
+   "kind": "sequence member (GRU over 45 values per window, 5 of them GSSC stage probabilities)",
+   "weight": 0.5
+  }
+ ],
+ "reading_table": "wtab of the pd head with the same encoder x correction table work/tables/rd_prior_final_c16.npz (written by src/mk_mx.py; identical in all nine heads)",
+ "packing": "src/submit.py --graph --pool --share",
+ "seeds": {
+  "all network training runs": 0,
+  "sequence member (final run)": "9 = 100 x --seed (0) + fold number (--fold all counts as 9)",
+  "cross-validation split": "20261026 (groups of participants) and 20261027 (held-out night of a seen participant)"
+ }
+}

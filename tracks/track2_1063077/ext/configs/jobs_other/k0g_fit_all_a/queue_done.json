@@ -1,0 +1,61 @@
+{
+  "name": "k0g_fit_all_a",
+  "priority": 7,
+  "cmd": [
+    "python",
+    "-B",
+    "scripts/k0g_fit.py",
+    "--round",
+    "all",
+    "--out",
+    "work/legacy/track2_local/k0g/fit_all_a"
+  ],
+  "config": {
+    "experiment": "K0+G package (user 11/18 ~11:45)",
+    "stage": "C1 fit",
+    "round": "all",
+    "script_rev": 1
+  },
+  "resource": {
+    "gpu": false,
+    "gpu_mem_gb": 0.0,
+    "cpu_workers": 0,
+    "omp_threads": 1,
+    "micro_batch": null,
+    "effective_batch": null,
+    "min_micro_batch": 1,
+    "bn_model": false,
+    "batch_key": null,
+    "mem_gb": 4.0,
+    "cpu_procs": 1,
+    "mem_key": "k0g_fit"
+  },
+  "avoid_gpus": [
+    "GPU-b6c5b769-6f07-e059-8170-de76329433d7"
+  ],
+  "config_hash": "c27fc599ef6c7aba98214cb5f921b25d9c8d03486f944e8e8d86272dc1eeb1e2",
+  "submitted_at": "2026-11-18T02:54:34.849790+00:00",
+  "attempt": 1,
+  "oom_retries": 0,
+  "history": [
+    {
+      "attempt": 1,
+      "exit_code": 0,
+      "gpu": "",
+      "micro_batch": null,
+      "gpu_peak_mib": null,
+      "finished_at": "2026-11-18T02:55:53.938136+00:00",
+      "host_peak_gb": 1.6
+    }
+  ],
+  "status": "DONE",
+  "pid": null,
+  "gpu_uuid": "",
+  "started_at": "2026-11-18T02:54:47.412513+00:00",
+  "started_ts": 1794970487.4125369,
+  "log": "work/legacy/track2_local/jobs/k0g_fit_all_a__c27fc599/attempt_01.log",
+  "output_dir": "work/legacy/track2_lcm/results/jobs/_u1115/k0g_fit_all_a__c27fc599",
+  "local_output_dir": "work/legacy/track2_local/jobs/k0g_fit_all_a__c27fc599",
+  "host_peak_gb": 1.6,
+  "finished_at": "2026-11-18T02:55:54.850152+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "name": "final_lf_FBCNetLF_ALL_s35",
+  "priority": 1,
+  "cmd": [
+    "python",
+    "-m",
+    "track2_lcm.train",
+    "--model",
+    "FBCNetLF",
+    "--fold",
+    "ALL",
+    "--seed",
+    "35",
+    "--val-participants",
+    "0",
+    "--epochs",
+    "30",
+    "--patience",
+    "0",
+    "--no-leakage-check",
+    "--model-kwargs",
+    "{\"fusion\": \"late\", \"drop\": 0.0, \"n_spat\": 4, \"n_temp\": 8, \"lf_weight\": 0.3, \"lf_channels\": [31, 30, 32, 33, 34, 35, 29, 28, 27, 36, 37, 38, 39, 26, 25, 24]}"
+  ],
+  "config": {
+    "tag": "final_lf",
+    "model": "FBCNetLF",
+    "fold": "ALL",
+    "seed": 35,
+    "purpose": "sealed member (user approval 2026-10-19); s39 = dud-guard spare"
+  },
+  "resource": {
+    "gpu": true,
+    "gpu_mem_gb": 2.0,
+    "cpu_workers": 0,
+    "omp_threads": 4,
+    "micro_batch": 32,
+    "effective_batch": 64,
+    "min_micro_batch": 8,
+    "bn_model": true,
+    "batch_key": "FBCNet"
+  },
+  "config_hash": "f6be055d2d18e7f63d5ee7a996aa7bfdb4cfbcef3f35ef4ba85eb91d0d66f9b3",
+  "submitted_at": "2026-10-19T05:45:11.557767+00:00",
+  "attempt": 1,
+  "oom_retries": 0,
+  "history": []
+}

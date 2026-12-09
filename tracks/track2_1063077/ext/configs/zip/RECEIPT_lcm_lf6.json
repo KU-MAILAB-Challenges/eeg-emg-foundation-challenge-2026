@@ -1,0 +1,317 @@
+{
+ "built": "2026-11-20 21:24:47 +0900",
+ "builder": "scripts/build_sprint_pkg.py --which rlgw144",
+ "jm_source_zip": "PROTEUS_final_v4a_p1a_r5a2_fast.zip",
+ "jm_source_zip_sha256": "f84b60c955c99abb230c8f066f8761f7a563a90ea49fa0b54a89ef53bdc03dad",
+ "jm_source_zip_md5": "aa703bda4b810d80a9a66cc75df1fd2d",
+ "unchanged_jm_files": [
+  "README.md",
+  "a1_feats.py",
+  "c1_feats.py",
+  "e1_feats.py",
+  "final_bufmode.pt",
+  "final_lib.py",
+  "final_members.pt",
+  "final_route.pt",
+  "fx_tslr.py",
+  "ident_tables.npz",
+  "m_feats.py",
+  "sp_feats.py",
+  "tta_core.py",
+  "tta_ops.py",
+  "tta_ops3.py",
+  "tta_ops_ra.py",
+  "xr_ident_stream.py",
+  "zoo.py"
+ ],
+ "changed_jm_files": {
+  "submission.py": "loader wrapped by lcm_lf.wrap; Solver name + '+LF6'"
+ },
+ "added_files": [
+  "lcm_lf.py",
+  "lcm_lf_config.json",
+  "RECEIPT_lcm_lf6.json",
+  "lcm_lf_0.pt",
+  "lcm_lf_1.pt",
+  "lcm_lf_2.pt",
+  "lcm_lf_3.pt",
+  "lcm_lf_4.pt",
+  "lcm_lf_5.pt"
+ ],
+ "lf_weights_sha256": {
+  "lcm_lf_0.pt": "f6342e1c9d2c39388f28522b0ae2e0acb5676ece3b7de35fe975c0ac78d8a49c",
+  "lcm_lf_1.pt": "9b06c6bc549b8e32cf50365589202a8cb679e0625e8b077c8a129039ddb7b5d8",
+  "lcm_lf_2.pt": "ca4dae1168365359c4a95b8fe2563d0f7ecfebe4165ac108df856b1e0b86ee73",
+  "lcm_lf_3.pt": "6382697e951ec5e65692204be4d2dee18f791730457b3e415a23f40a9f50c0d8",
+  "lcm_lf_4.pt": "10f4cb8b050b05cbc1f634eeba69e3cb02ad38061d8cb0a57fdf1a07ab429913",
+  "lcm_lf_5.pt": "ad015bc2fe3c2d62331fd5473032c6f1cf3935dfa991130644b34afba57e5744"
+ },
+ "lf_vote_total": 0.375,
+ "lf_members": "FBCNetLF x 3 + FBCNetLF+crop x 3, trained on all public PROTEUS sessions (sealed V4L / v2_A members)",
+ "lf_library": "LF_LIB of recipes_board/lcm_b1_r5a_lf6/recipe.py (sealed member code + LFVote)",
+ "readme_variant": {
+  "built": "2026-11-17 13:53:42 +0900",
+  "builder": "scripts/build_readme_variant.py --base s1",
+  "base_zip_sha256": "c86bb529efb016299d501a6dea46a7f951a70a84ad8c20ef31ed0bd4bacba9f9",
+  "changed": "README.md only (note at the top + addendum: LF6, relabel gate, data / method declaration); RECEIPT updated"
+ },
+ "readme_jm_statement": true,
+ "sg_src": "fast",
+ "base": {
+  "package": "work/legacy/track2_local/packages/r5a2_lf6_k0g4_fast_jm/r5a2_lf6_k0g4_fast_jm",
+  "zip_sha256": "026434c119daf010e0540ae777821b7619a0bdf6ea12f0799e9b83bcddfb7d06"
+ },
+ "solver": "FXv4-p1a-R5a2s+LF6+B1.5+SG4@0.75+WP2+RH2+WGKH1S+RLG+T1dbp+WP2W144",
+ "offline_tag": "R5nrt+vB1.5+LF0.375+LFXgsgtop4@0.5",
+ "lcm_lf_py": {
+  "source": "work/legacy/track2_local/packages/r5a2_lf6_rlg_p2/r5a2_lf6_rlg_p2/lcm_lf.py",
+  "sha256": "629d46489f8a39bbf9a05bdf3cb6e162297fcb62dd9815b5cb1ba10d2b09dd1a"
+ },
+ "relabel_gate": false,
+ "seed": {
+  "on": true,
+  "from_zip_sha256": "59cf4773a378373bf62ca00df948d4e5157575b0d82887162765d39f36cc70f0",
+  "files": {
+   "final_lib.py": "c58c8fd4f46644931f9742df66ee9a7918c9817c1ef1c57dbe6f972836f74a10",
+   "final_members.pt": "3c15e7ba2d9683739d93f555cd5b0ee9bef1ef367d7d94f47f8cdd43cf01645e",
+   "final_route.pt": "8cfac1a7d25e2ea3bc01a1967a4117ee46ad47b03736074694a0f92af2449536"
+  },
+  "rows": 1908,
+  "heads": 32
+ },
+ "bundle_vote_factor": 1.5,
+ "bundle_members": {
+  "E1": [
+   "e1:icohA_ea",
+   "e1:icohB_ea",
+   "e1:icohf_ea",
+   "e1:icohf_rie",
+   "e1:dwpli_ea",
+   "e1:wpli_ea",
+   "e1:lagcoh_rie"
+  ],
+  "SP": [
+   "sp:sl8_ea_hp"
+  ],
+  "A1": [
+   "s2a:L_sl8_raw_wh2",
+   "s2a:N_bil_c"
+  ],
+  "C1": [
+   "s2c:vq_mid_4.ea.lr",
+   "s2c:vqt_mid_6.ea.lr",
+   "s2c:env_slope.ea.lr",
+   "s2c:env_acf.ea.lr",
+   "s2c:env_stat.ea.lr",
+   "s2c:msb6.ea.lr",
+   "s2c:vqc_alpha_8.ea.lr",
+   "s2c:vq_beta_4.ea.lr"
+  ]
+ },
+ "bundle_votes": {
+  "E1": 0.5,
+  "SP": 0.25,
+  "A1": 0.5,
+  "C1": 1.0
+ },
+ "sg": {
+  "module": "lcm_sg.py (src/track2_lcm/pkg_lcm_sg_fast.py)",
+  "fit_dir": "work/legacy/track2_local/k0g/fit_all_a",
+  "fit": {
+   "round": "all",
+   "n_train": 2655,
+   "n_train_people": 10,
+   "n_train_sessions": 14,
+   "n_test": 2655,
+   "test_sessions": 14,
+   "members": [
+    "sg-w-x-4-3-t.ea.lr",
+    "sg-w-x-6-3-t.ea.lr",
+    "sg-th-x-8-2-t.ea.lr",
+    "sg-w-x-8-2-t.ea.lr"
+   ],
+   "vote": 0.5,
+   "recipe": "scripts/g_scan.py build_one (imported)",
+   "python": "3.13.3",
+   "numpy": "2.5.2",
+   "sklearn": "1.9.1",
+   "prior_shape": [
+    41,
+    41
+   ],
+   "fits": {
+    "sg-w-x-4-3-t.ea.lr": {
+     "d": 155,
+     "C": 0.001,
+     "cv": 0.4202116669239175,
+     "finite_train": true,
+     "finite_test_stream": true,
+     "n_iter": [
+      9
+     ],
+     "seconds": 12.2
+    },
+    "sg-w-x-6-3-t.ea.lr": {
+     "d": 399,
+     "C": 0.001,
+     "cv": 0.422227361981712,
+     "finite_train": true,
+     "finite_test_stream": true,
+     "n_iter": [
+      9
+     ],
+     "seconds": 25.5
+    },
+    "sg-th-x-8-2-t.ea.lr": {
+     "d": 90,
+     "C": 0.01,
+     "cv": 0.39795907735137664,
+     "finite_train": true,
+     "finite_test_stream": true,
+     "n_iter": [
+      14
+     ],
+     "seconds": 5.1
+    },
+    "sg-w-x-8-2-t.ea.lr": {
+     "d": 90,
+     "C": 0.001,
+     "cv": 0.4213072011303593,
+     "finite_train": true,
+     "finite_test_stream": true,
+     "n_iter": [
+      6
+     ],
+     "seconds": 7.5
+    }
+   },
+   "seconds": 53.9
+  },
+  "vote": 0.5,
+  "files": {
+   "lcm_sg.py": "46484a45554a243528ecb1c1497f3f765056029960bcc27aa45dd69847bc9fec",
+   "lcm_sg_0.npz": "1ffb5fdbb62a993532b61adce3ce1f343cb418e0fcc284d981455b6419c046e1",
+   "lcm_sg_1.npz": "c012d73b12e5b1a7f93fd75aed96ffe53304fd6a25e824577fc0adfa4c976dbd",
+   "lcm_sg_2.npz": "252af424a601e14cea6ebbf4110dfd5ca2d53109d1627108eebf709c166e907a",
+   "lcm_sg_3.npz": "3bec10f3589622dc415c09ee5fc2d7963c9467d67907546a366b1fb2cb718361",
+   "lcm_sg_config.json": "f41919da6b6e9eec89af66e128ff645624b508abd998095547fae2a174a8f8b9",
+   "lcm_sg_prior.npz": "fc52bf4c2da31efda9d909da26efa5b32d16f151d769a11eb2e323e68304b6fa"
+  }
+ },
+ "g_vote": 0.75,
+ "winprior2": {
+  "W": 144,
+  "gamma": 0.5
+ },
+ "d1_of": {
+  "package": "work/legacy/track2_local/packages/r5a2_lf6_k0g475_fast_yh1s_jm/r5a2_lf6_k0g475_fast_yh1s_jm",
+  "zip_sha256": "f8a5508d43fe2ace54cb5af689177a549ce82752fb4cbfb2147d1e2e663a35f6"
+ },
+ "d1_changes": {
+  "rh2": {
+   "enabled": true,
+   "vote": 0.5,
+   "every": 20,
+   "warm": 20,
+   "d": 20,
+   "cap": 240,
+   "maps": "lcm_rh2_maps.npz",
+   "T0": 10,
+   "hi": 0.5,
+   "prereg": "docs/prereg/S_1118.md §11"
+  }
+ },
+ "head_module": "pkg_lcm_rh2",
+ "rh2_maps_sha256": "d8fb04e1977f6c6f51361e9b6f371e53ab7febd521da496738ecedeb31923f9a",
+ "wgk_of": {
+  "package": "work/legacy/track2_local/packages/r5a2_lf6_k0g475_fast_yh1srh2_jm/r5a2_lf6_k0g475_fast_yh1srh2_jm",
+  "zip_sha256": "bbe46ebf1aeb5e5981847d5bfb7b3b8d6aeb07a4a2b8bfbaf37bc7313e665dbd"
+ },
+ "wgk": {
+  "sgw43": {
+   "enabled": true,
+   "vote": 0.125
+  },
+  "pmo": {
+   "enabled": true,
+   "w": 0.2
+  },
+  "d3": {
+   "enabled": false,
+   "note": "not included: undefined with PHeadR (seed)"
+  },
+  "plan": "H1 + seed: auth16, WP2, seed (user 11/20 00:25, W2)"
+ },
+ "lf_vote": 0.5,
+ "rh2_every": 10,
+ "jm_files": {
+  "pm_mix.py": {
+   "source": "work/legacy/track2_jm/submission/final_f2n_p2_pmo/pm_mix.py",
+   "sha256": "4792e7ed1c83add04b18b58821b62576efb873aa852374f1aa22f10693b4b18c"
+  },
+  "final_pm.pt": {
+   "source": "work/legacy/track2_jm/submission/final_f2n_p2_pmo/final_pm.pt",
+   "sha256": "2f91a6bbd23ea9980e062ccb3f06b89559f2b82c5a3353a2ed690c3a5eccb096"
+  }
+ },
+ "sprint_of": {
+  "package": "work/legacy/track2_local/packages/r5a2_lf6_k0g475_fast_wgkh1s_jm/r5a2_lf6_k0g475_fast_wgkh1s_jm",
+  "zip_sha256": "24054dd7be86ca911c48caf8c632e45edda757cf058231174805aad8b7f35b6a"
+ },
+ "gate": {
+  "enabled": true,
+  "relabel_gate": "unrouted",
+  "relabel": {
+   "beta": 0.5,
+   "rounds": 3,
+   "cproto_lam": 3.0
+  },
+  "relabel_gpu": true,
+  "loader": "lcm_gate.apply after lcm_rh2.wrap"
+ },
+ "rh2": {
+  "enabled": true,
+  "vote": 0.5,
+  "every": 20,
+  "warm": 20,
+  "d": 20,
+  "cap": 240,
+  "maps": "lcm_rh2_maps.npz",
+  "T0": 10,
+  "hi": 0.5,
+  "prereg": "docs/prereg/S_1118.md §11",
+  "kinds": "bp",
+  "t1_variant": "dbp"
+ },
+ "t1": {
+  "variant": "dbp",
+  "source": "scripts/t1_heads.py make (verbatim)"
+ },
+ "replay_cfg": {
+  "buf": "auth16",
+  "seed": "r5a2",
+  "blocks": [
+   [
+    "gsgtop4",
+    0.75
+   ],
+   [
+    "sgw43",
+    0.125
+   ]
+  ],
+  "wp2": [
+   144,
+   0.5
+  ],
+  "rh2": 0.5,
+  "lf": 0.5,
+  "t1": "dbp",
+  "pmo": 0.2,
+  "rlg": 1
+ },
+ "variant_of": {
+  "package": "work/legacy/track2_local/packages/wgkh1s_rlg_dbp_jm/wgkh1s_rlg_dbp_jm",
+  "note": "P1 + WinPrior2 W 144 (lcm_lf_config.json winprior2 only)"
+ }
+}

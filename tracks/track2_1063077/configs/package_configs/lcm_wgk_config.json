@@ -1,0 +1,15 @@
+{
+ "sgw43": {
+  "enabled": true,
+  "vote": 0.125
+ },
+ "pmo": {
+  "enabled": true,
+  "w": 0.2
+ },
+ "d3": {
+  "enabled": false,
+  "note": "not included: undefined with PHeadR (seed)"
+ },
+ "plan": "H1 + seed: auth16, WP2, seed (user 11/20 00:25, W2)"
+}

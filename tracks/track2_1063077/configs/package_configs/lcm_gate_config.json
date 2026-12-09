@@ -1,0 +1,11 @@
+{
+ "enabled": true,
+ "relabel_gate": "unrouted",
+ "relabel": {
+  "beta": 0.5,
+  "rounds": 3,
+  "cproto_lam": 3.0
+ },
+ "relabel_gpu": true,
+ "loader": "lcm_gate.apply after lcm_rh2.wrap"
+}

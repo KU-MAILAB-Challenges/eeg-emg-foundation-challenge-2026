@@ -1,0 +1,13 @@
+--- jm_R5a2/final_lib.py	2026-11-15 17:16:20.000000000 +0900
++++ shipped/final_lib.py	2026-11-20 21:24:42.000000000 +0900
+@@ -511,8 +511,8 @@
+     if not tables:
+         return FinalStream4(nets, ck["aligns"], ck["R0"], ck["L0"], ck["lam"], dev, info, ck["design"]["base_pipeline"], n0=ck["n0"], chunk=ck["chunk"], perm=perm)
+     rt = torch.load(os.path.join(str(d), "final_route.pt"), map_location="cpu", weights_only=False)
+-    assert not any(k.startswith("seed") for k in rt), "R4n: final_route.pt must not hold training examples"
+-    seed = _Shared({})                                                  # R4n (final_pack8.py): no stored training windows / labels; personal heads = plain PHead
++    Y = np.asarray(rt["seed_Y"], np.float64); subj = np.asarray(rt["seed_subj"]).astype(str)
++    seed = _Shared({int(i): dict(F=T.normalize(np.asarray(F, np.float64)), Y=Y, subj=subj) for i, F in rt["seed_F"].items()})
+     mu = {int(i): np.asarray(m, np.float64) for i, m in rt["fid_mu"].items()}
+     experts = {int(a): [build(s, ck["n_chans"], ck["n_times"]).to(dev).eval() for s in specs] for a, specs in rt["experts"].items()}
+     st = _Static(subjects=[str(s) for s in rt["subjects"]], fid_ids=[int(i) for i in rt["fid_ids"]], fid_w=np.asarray(rt["fid_w"], np.float64),

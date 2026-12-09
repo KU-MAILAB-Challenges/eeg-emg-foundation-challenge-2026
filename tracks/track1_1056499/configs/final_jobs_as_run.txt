@@ -1,0 +1,7 @@
+@dg_train_t2s.py --backbone cogcap --method base --hp rep=3,t2map=reref,t2scale=1 --extra things2 --round all --seed 0 --epochs 12 --bs 1024 --out results_final --save_model final_models_t2
+@dg_train_t2s.py --backbone srt --method base --hp rep=3,gate=full,t2map=reref,t2scale=1 --extra things2 --round all --seed 0 --epochs 12 --bs 1024 --out results_final --save_model final_models_t2
+@dg_train_t2s.py --backbone reve --method base --hp rep=3,lr_enc=0.0001,t2map=reref,t2scale=1 --extra things2 --round all --seed 0 --epochs 6 --bs 512 --out results_final --save_model final_models_t2
+@dg_train_t2s.py --backbone reve --method base --hp rep=3,lr_enc=0.0002,t2map=reref,t2scale=1 --extra things2 --round all --seed 0 --epochs 6 --bs 512 --out results_final --save_model final_models_t2
+@dg_train_t2s.py --backbone reve --method base --hp rep=3,lr_enc=0.0003,t2map=reref,t2scale=1 --extra things2 --round all --seed 0 --epochs 6 --bs 512 --out results_final --save_model final_models_t2
+@dg_train_t2s.py --backbone reve --method base --hp rep=3,lr_enc=0.0001,unnorm=1,t2map=reref,t2scale=1 --extra things2 --round all --seed 0 --epochs 6 --bs 512 --out results_final --save_model final_models_t2
+@dg_train_t2s.py --backbone cogcap --method base --hp rep=3,unnorm=1,utau=4,t2map=reref,t2scale=1 --extra things2 --round all --seed 0 --epochs 12 --bs 1024 --out results_final --save_model final_models_t2

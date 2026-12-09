@@ -1,0 +1,8 @@
+This submission includes a port of the EEG pathway of GSSC (Greifswald Sleep Stage Classifier, version 0.0.9;
+J. Hanna & A. Floel, "An accessible and versatile deep learning-based sleep stage classifier", Frontiers in Neuroinformatics 17 (2023),
+doi:10.3389/fninf.2023.1086634; https://github.com/jshanna100/gssc). The GSSC network weights (key "gssc" in weights.pt) and the
+layer structure (re-expressed with standard PyTorch layers in submission.py: _GRes, _GBott, _gbuild, GsscEEG, gssc_prep) are
+licensed under the GNU Affero General Public License v3.0 (see LICENSE_GSSC.txt). The complete corresponding source of this
+submission (submission.py) is included in this archive. GSSC was trained by its authors on National Sleep Research Resource (NSRR)
+datasets (e.g. SHHS, CFS, NCH Sleep DataBank, Wisconsin Sleep Cohort). Use here: per 5-s window, stage probabilities of the past
+30 s (derivations -TP9 and -TP10) are inputs to one ensemble member (an independent recurrent sequence model).

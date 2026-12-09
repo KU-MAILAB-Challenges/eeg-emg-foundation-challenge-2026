@@ -1,0 +1,1908 @@
+{
+ "protocol_version": "2026-10-14.1",
+ "source": "data/raw/proteus_nm000290 (NEMAR nm000290 v1.0.0)",
+ "U": [
+  {
+   "fold": "U_P01",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P01",
+     "session": "1"
+    }
+   ]
+  },
+  {
+   "fold": "U_P02",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P02",
+     "session": "1"
+    }
+   ]
+  },
+  {
+   "fold": "U_P03",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P03",
+     "session": "1"
+    }
+   ]
+  },
+  {
+   "fold": "U_P04",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    }
+   ]
+  },
+  {
+   "fold": "U_P05",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P05",
+     "session": "1"
+    }
+   ]
+  },
+  {
+   "fold": "U_P06",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P06",
+     "session": "1"
+    }
+   ]
+  },
+  {
+   "fold": "U_P07",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P07",
+     "session": "1"
+    }
+   ]
+  },
+  {
+   "fold": "U_P08",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P08",
+     "session": "1"
+    }
+   ]
+  },
+  {
+   "fold": "U_P09",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P09",
+     "session": "1"
+    }
+   ]
+  },
+  {
+   "fold": "U_P10",
+   "protocol": "U",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ]
+  }
+ ],
+ "S": [
+  {
+   "fold": "S_P04",
+   "protocol": "S",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    }
+   ]
+  },
+  {
+   "fold": "S_P10",
+   "protocol": "S",
+   "fit": [
+    {
+     "participant": "P01",
+     "session": "1"
+    },
+    {
+     "participant": "P02",
+     "session": "1"
+    },
+    {
+     "participant": "P03",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "1"
+    },
+    {
+     "participant": "P04",
+     "session": "2"
+    },
+    {
+     "participant": "P04",
+     "session": "3"
+    },
+    {
+     "participant": "P05",
+     "session": "1"
+    },
+    {
+     "participant": "P06",
+     "session": "1"
+    },
+    {
+     "participant": "P07",
+     "session": "1"
+    },
+    {
+     "participant": "P08",
+     "session": "1"
+    },
+    {
+     "participant": "P09",
+     "session": "1"
+    },
+    {
+     "participant": "P10",
+     "session": "1"
+    }
+   ],
+   "eval": [
+    {
+     "participant": "P10",
+     "session": "2"
+    },
+    {
+     "participant": "P10",
+     "session": "3"
+    }
+   ]
+  }
+ ],
+ "WARMUP_SUBMISSION": {
+  "fold": "WARMUP_SUBMISSION",
+  "protocol": "WARMUP_SUBMISSION",
+  "fit": [
+   {
+    "participant": "P01",
+    "session": "1"
+   },
+   {
+    "participant": "P02",
+    "session": "1"
+   },
+   {
+    "participant": "P03",
+    "session": "1"
+   },
+   {
+    "participant": "P05",
+    "session": "1"
+   },
+   {
+    "participant": "P06",
+    "session": "1"
+   },
+   {
+    "participant": "P07",
+    "session": "1"
+   },
+   {
+    "participant": "P08",
+    "session": "1"
+   },
+   {
+    "participant": "P10",
+    "session": "1"
+   },
+   {
+    "participant": "P10",
+    "session": "2"
+   },
+   {
+    "participant": "P10",
+    "session": "3"
+   }
+  ],
+  "eval": [
+   {
+    "participant": "P04",
+    "session": "1"
+   },
+   {
+    "participant": "P04",
+    "session": "2"
+   },
+   {
+    "participant": "P04",
+    "session": "3"
+   },
+   {
+    "participant": "P09",
+    "session": "1"
+   }
+  ],
+  "note": "eval streams = public warm-up test participants; scores indicative only, never for selection"
+ },
+ "WARMUP_SPLIT": {
+  "status": "DERIVED_SIMULATED_SKLEARNSPLIT",
+  "train": [
+   "P01",
+   "P02",
+   "P03",
+   "P06",
+   "P07",
+   "P10"
+  ],
+  "val": [
+   "P05",
+   "P08"
+  ],
+  "test": [
+   "P04",
+   "P09"
+  ],
+  "basis": "neuralset 0.4.0 SklearnSplit over subjects sorted by neuralfetch iter_timelines"
+ },
+ "participants": {
+  "P01": [
+   "1"
+  ],
+  "P02": [
+   "1"
+  ],
+  "P03": [
+   "1"
+  ],
+  "P04": [
+   "1",
+   "2",
+   "3"
+  ],
+  "P05": [
+   "1"
+  ],
+  "P06": [
+   "1"
+  ],
+  "P07": [
+   "1"
+  ],
+  "P08": [
+   "1"
+  ],
+  "P09": [
+   "1"
+  ],
+  "P10": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ "inventory": [
+  {
+   "participant": "P01",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 1,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P01/ses-1/eeg/sub-P01_ses-1_task-AcquisitionGraz_run-1_eeg.edf"
+  },
+  {
+   "participant": "P01",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 2,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 11,
+   "n_sub": 12,
+   "n_word": 11,
+   "edf": "data/raw/proteus_nm000290/sub-P01/ses-1/eeg/sub-P01_ses-1_task-AcquisitionBH_run-2_eeg.edf"
+  },
+  {
+   "participant": "P01",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 3,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P01/ses-1/eeg/sub-P01_ses-1_task-OnlineRawGraz_run-3_eeg.edf"
+  },
+  {
+   "participant": "P01",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 4,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P01/ses-1/eeg/sub-P01_ses-1_task-OnlineRawGraz_run-4_eeg.edf"
+  },
+  {
+   "participant": "P01",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 5,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P01/ses-1/eeg/sub-P01_ses-1_task-OnlineRawBH_run-5_eeg.edf"
+  },
+  {
+   "participant": "P01",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 6,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P01/ses-1/eeg/sub-P01_ses-1_task-OnlineRawBH_run-6_eeg.edf"
+  },
+  {
+   "participant": "P02",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 11,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P02/ses-1/eeg/sub-P02_ses-1_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P02",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P02/ses-1/eeg/sub-P02_ses-1_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P02",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 3,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P02/ses-1/eeg/sub-P02_ses-1_task-OnlineRawBH_run-3_eeg.edf"
+  },
+  {
+   "participant": "P02",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 4,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P02/ses-1/eeg/sub-P02_ses-1_task-OnlineRawBH_run-4_eeg.edf"
+  },
+  {
+   "participant": "P02",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 5,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P02/ses-1/eeg/sub-P02_ses-1_task-OnlineRawGraz_run-5_eeg.edf"
+  },
+  {
+   "participant": "P02",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 6,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P02/ses-1/eeg/sub-P02_ses-1_task-OnlineRawGraz_run-6_eeg.edf"
+  },
+  {
+   "participant": "P03",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 11,
+   "n_sub": 10,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P03/ses-1/eeg/sub-P03_ses-1_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P03",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P03/ses-1/eeg/sub-P03_ses-1_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P03",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 3,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P03/ses-1/eeg/sub-P03_ses-1_task-OnlineRawBH_run-3_eeg.edf"
+  },
+  {
+   "participant": "P03",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 4,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P03/ses-1/eeg/sub-P03_ses-1_task-OnlineRawBH_run-4_eeg.edf"
+  },
+  {
+   "participant": "P03",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 5,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P03/ses-1/eeg/sub-P03_ses-1_task-OnlineRawGraz_run-5_eeg.edf"
+  },
+  {
+   "participant": "P03",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 6,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P03/ses-1/eeg/sub-P03_ses-1_task-OnlineRawGraz_run-6_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 10,
+   "n_sub": 11,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-1/eeg/sub-P04_ses-1_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-1/eeg/sub-P04_ses-1_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 3,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-1/eeg/sub-P04_ses-1_task-OnlineRawBH_run-3_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 4,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-1/eeg/sub-P04_ses-1_task-OnlineRawGraz_run-4_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 5,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-1/eeg/sub-P04_ses-1_task-OnlineRawBH_run-5_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 6,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-1/eeg/sub-P04_ses-1_task-OnlineRawGraz_run-6_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "2",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 10,
+   "n_word": 11,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-2/eeg/sub-P04_ses-2_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "2",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-2/eeg/sub-P04_ses-2_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "2",
+   "task": "OnlineRawBH",
+   "run": 3,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-2/eeg/sub-P04_ses-2_task-OnlineRawBH_run-3_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "2",
+   "task": "OnlineRawBH",
+   "run": 4,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-2/eeg/sub-P04_ses-2_task-OnlineRawBH_run-4_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "2",
+   "task": "OnlineRawGraz",
+   "run": 5,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-2/eeg/sub-P04_ses-2_task-OnlineRawGraz_run-5_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "2",
+   "task": "OnlineRawGraz",
+   "run": 6,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-2/eeg/sub-P04_ses-2_task-OnlineRawGraz_run-6_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "3",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 10,
+   "n_sub": 11,
+   "n_word": 11,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-3/eeg/sub-P04_ses-3_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "3",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-3/eeg/sub-P04_ses-3_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "3",
+   "task": "OnlineRawBH",
+   "run": 3,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-3/eeg/sub-P04_ses-3_task-OnlineRawBH_run-3_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "3",
+   "task": "OnlineRawGraz",
+   "run": 4,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-3/eeg/sub-P04_ses-3_task-OnlineRawGraz_run-4_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "3",
+   "task": "OnlineRawGraz",
+   "run": 5,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-3/eeg/sub-P04_ses-3_task-OnlineRawGraz_run-5_eeg.edf"
+  },
+  {
+   "participant": "P04",
+   "session": "3",
+   "task": "OnlineRawBH",
+   "run": 6,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P04/ses-3/eeg/sub-P04_ses-3_task-OnlineRawBH_run-6_eeg.edf"
+  },
+  {
+   "participant": "P05",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 1,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P05/ses-1/eeg/sub-P05_ses-1_task-AcquisitionGraz_run-1_eeg.edf"
+  },
+  {
+   "participant": "P05",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 2,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 11,
+   "n_sub": 11,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P05/ses-1/eeg/sub-P05_ses-1_task-AcquisitionBH_run-2_eeg.edf"
+  },
+  {
+   "participant": "P05",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 3,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P05/ses-1/eeg/sub-P05_ses-1_task-OnlineRawGraz_run-3_eeg.edf"
+  },
+  {
+   "participant": "P05",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 4,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P05/ses-1/eeg/sub-P05_ses-1_task-OnlineRawBH_run-4_eeg.edf"
+  },
+  {
+   "participant": "P05",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 5,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P05/ses-1/eeg/sub-P05_ses-1_task-OnlineRawGraz_run-5_eeg.edf"
+  },
+  {
+   "participant": "P05",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 6,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P05/ses-1/eeg/sub-P05_ses-1_task-OnlineRawBH_run-6_eeg.edf"
+  },
+  {
+   "participant": "P06",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 10,
+   "n_sub": 11,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P06/ses-1/eeg/sub-P06_ses-1_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P06",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P06/ses-1/eeg/sub-P06_ses-1_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P06",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 3,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P06/ses-1/eeg/sub-P06_ses-1_task-OnlineRawBH_run-3_eeg.edf"
+  },
+  {
+   "participant": "P06",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 4,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P06/ses-1/eeg/sub-P06_ses-1_task-OnlineRawGraz_run-4_eeg.edf"
+  },
+  {
+   "participant": "P06",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 5,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P06/ses-1/eeg/sub-P06_ses-1_task-OnlineRawBH_run-5_eeg.edf"
+  },
+  {
+   "participant": "P06",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 6,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P06/ses-1/eeg/sub-P06_ses-1_task-OnlineRawGraz_run-6_eeg.edf"
+  },
+  {
+   "participant": "P07",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 11,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P07/ses-1/eeg/sub-P07_ses-1_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P07",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P07/ses-1/eeg/sub-P07_ses-1_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P07",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 3,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P07/ses-1/eeg/sub-P07_ses-1_task-OnlineRawGraz_run-3_eeg.edf"
+  },
+  {
+   "participant": "P07",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 4,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P07/ses-1/eeg/sub-P07_ses-1_task-OnlineRawBH_run-4_eeg.edf"
+  },
+  {
+   "participant": "P07",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 5,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P07/ses-1/eeg/sub-P07_ses-1_task-OnlineRawGraz_run-5_eeg.edf"
+  },
+  {
+   "participant": "P07",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 6,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P07/ses-1/eeg/sub-P07_ses-1_task-OnlineRawBH_run-6_eeg.edf"
+  },
+  {
+   "participant": "P08",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 11,
+   "n_sub": 12,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P08/ses-1/eeg/sub-P08_ses-1_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P08",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P08/ses-1/eeg/sub-P08_ses-1_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P08",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 3,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P08/ses-1/eeg/sub-P08_ses-1_task-OnlineRawGraz_run-3_eeg.edf"
+  },
+  {
+   "participant": "P08",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 4,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P08/ses-1/eeg/sub-P08_ses-1_task-OnlineRawGraz_run-4_eeg.edf"
+  },
+  {
+   "participant": "P08",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 5,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P08/ses-1/eeg/sub-P08_ses-1_task-OnlineRawBH_run-5_eeg.edf"
+  },
+  {
+   "participant": "P08",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 6,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P08/ses-1/eeg/sub-P08_ses-1_task-OnlineRawBH_run-6_eeg.edf"
+  },
+  {
+   "participant": "P09",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 9,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P09/ses-1/eeg/sub-P09_ses-1_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P09",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P09/ses-1/eeg/sub-P09_ses-1_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P09",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 3,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P09/ses-1/eeg/sub-P09_ses-1_task-OnlineRawGraz_run-3_eeg.edf"
+  },
+  {
+   "participant": "P09",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 4,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P09/ses-1/eeg/sub-P09_ses-1_task-OnlineRawBH_run-4_eeg.edf"
+  },
+  {
+   "participant": "P09",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 5,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P09/ses-1/eeg/sub-P09_ses-1_task-OnlineRawBH_run-5_eeg.edf"
+  },
+  {
+   "participant": "P09",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 6,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P09/ses-1/eeg/sub-P09_ses-1_task-OnlineRawGraz_run-6_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "1",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-1/eeg/sub-P10_ses-1_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "1",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-1/eeg/sub-P10_ses-1_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 3,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-1/eeg/sub-P10_ses-1_task-OnlineRawBH_run-3_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 4,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-1/eeg/sub-P10_ses-1_task-OnlineRawGraz_run-4_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "1",
+   "task": "OnlineRawBH",
+   "run": 5,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-1/eeg/sub-P10_ses-1_task-OnlineRawBH_run-5_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "1",
+   "task": "OnlineRawGraz",
+   "run": 6,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-1/eeg/sub-P10_ses-1_task-OnlineRawGraz_run-6_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "2",
+   "task": "AcquisitionBH",
+   "run": 1,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 11,
+   "n_sub": 10,
+   "n_word": 9,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-2/eeg/sub-P10_ses-2_task-AcquisitionBH_run-1_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "2",
+   "task": "AcquisitionGraz",
+   "run": 2,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-2/eeg/sub-P10_ses-2_task-AcquisitionGraz_run-2_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "2",
+   "task": "OnlineRawGraz",
+   "run": 3,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-2/eeg/sub-P10_ses-2_task-OnlineRawGraz_run-3_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "2",
+   "task": "OnlineRawBH",
+   "run": 4,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-2/eeg/sub-P10_ses-2_task-OnlineRawBH_run-4_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "2",
+   "task": "OnlineRawBH",
+   "run": 5,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-2/eeg/sub-P10_ses-2_task-OnlineRawBH_run-5_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "2",
+   "task": "OnlineRawGraz",
+   "run": 6,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-2/eeg/sub-P10_ses-2_task-OnlineRawGraz_run-6_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "3",
+   "task": "AcquisitionGraz",
+   "run": 1,
+   "interface": "Graz",
+   "mode": "acquisition",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-3/eeg/sub-P10_ses-3_task-AcquisitionGraz_run-1_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "3",
+   "task": "AcquisitionBH",
+   "run": 2,
+   "interface": "BrainHero",
+   "mode": "acquisition",
+   "n_mi": 11,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-3/eeg/sub-P10_ses-3_task-AcquisitionBH_run-2_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "3",
+   "task": "OnlineRawGraz",
+   "run": 3,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-3/eeg/sub-P10_ses-3_task-OnlineRawGraz_run-3_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "3",
+   "task": "OnlineRawGraz",
+   "run": 4,
+   "interface": "Graz",
+   "mode": "online",
+   "n_mi": 10,
+   "n_sub": 10,
+   "n_word": 10,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-3/eeg/sub-P10_ses-3_task-OnlineRawGraz_run-4_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "3",
+   "task": "OnlineRawBH",
+   "run": 5,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-3/eeg/sub-P10_ses-3_task-OnlineRawBH_run-5_eeg.edf"
+  },
+  {
+   "participant": "P10",
+   "session": "3",
+   "task": "OnlineRawBH",
+   "run": 6,
+   "interface": "BrainHero",
+   "mode": "online",
+   "n_mi": 12,
+   "n_sub": 12,
+   "n_word": 12,
+   "edf": "data/raw/proteus_nm000290/sub-P10/ses-3/eeg/sub-P10_ses-3_task-OnlineRawBH_run-6_eeg.edf"
+  }
+ ],
+ "sha256": "a5d74019b4e3ab891854d4f90e51334357fdfd41e2bd60881804f7e19b8fbbf4"
+}

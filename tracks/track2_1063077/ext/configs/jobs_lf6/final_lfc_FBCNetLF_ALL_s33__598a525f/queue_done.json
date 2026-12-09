@@ -1,0 +1,65 @@
+{
+  "name": "final_lfc_FBCNetLF_ALL_s33",
+  "priority": 1,
+  "cmd": [
+    "python",
+    "-m",
+    "track2_lcm.train",
+    "--model",
+    "FBCNetLF",
+    "--fold",
+    "ALL",
+    "--seed",
+    "33",
+    "--val-participants",
+    "0",
+    "--epochs",
+    "30",
+    "--patience",
+    "0",
+    "--no-leakage-check",
+    "--model-kwargs",
+    "{\"fusion\": \"late\", \"drop\": 0.0, \"n_spat\": 4, \"n_temp\": 8, \"lf_weight\": 0.3, \"lf_channels\": [31, 30, 32, 33, 34, 35, 29, 28, 27, 36, 37, 38, 39, 26, 25, 24]}",
+    "--crop-data",
+    "official_s0p5_v1,official_s1p5_v1"
+  ],
+  "config": {
+    "tag": "final_lfc",
+    "model": "FBCNetLF",
+    "fold": "ALL",
+    "seed": 33,
+    "purpose": "sealed member (user approval 2026-10-19); s39 = dud-guard spare"
+  },
+  "resource": {
+    "gpu": true,
+    "gpu_mem_gb": 2.0,
+    "cpu_workers": 0,
+    "omp_threads": 4,
+    "micro_batch": 32,
+    "effective_batch": 64,
+    "min_micro_batch": 8,
+    "bn_model": true,
+    "batch_key": "FBCNet"
+  },
+  "config_hash": "598a525fe05507fd7f717d98a6ab5d7caca5b87ec0df6ddff68e54fbf5f5cade",
+  "submitted_at": "2026-10-19T05:45:11.572972+00:00",
+  "attempt": 1,
+  "oom_retries": 0,
+  "history": [
+    {
+      "attempt": 1,
+      "exit_code": 0,
+      "gpu": "GPU-b6c5b769-6f07-e059-8170-de76329433d7",
+      "micro_batch": 32,
+      "finished_at": "2026-10-19T05:51:08.006495+00:00"
+    }
+  ],
+  "status": "DONE",
+  "pid": null,
+  "gpu_uuid": "GPU-b6c5b769-6f07-e059-8170-de76329433d7",
+  "started_at": "2026-10-19T05:45:33.386052+00:00",
+  "started_ts": 1792388733.3860934,
+  "log": "results/scheduler/logs/final_lfc_FBCNetLF_ALL_s33/attempt_01.log",
+  "output_dir": "results/jobs/final_lfc_FBCNetLF_ALL_s33__598a525f",
+  "finished_at": "2026-10-19T05:51:08.057771+00:00"
+}

@@ -1,0 +1,55 @@
+{
+ "members": [
+  {
+   "name": "sg-w-x-4-3-t.ea.lr",
+   "file": "lcm_sg_0.npz",
+   "band": "w",
+   "lo": 1.0,
+   "hi": 45.0,
+   "stride": 1,
+   "lev": 3,
+   "m": 4,
+   "d": 155
+  },
+  {
+   "name": "sg-w-x-6-3-t.ea.lr",
+   "file": "lcm_sg_1.npz",
+   "band": "w",
+   "lo": 1.0,
+   "hi": 45.0,
+   "stride": 1,
+   "lev": 3,
+   "m": 6,
+   "d": 399
+  },
+  {
+   "name": "sg-th-x-8-2-t.ea.lr",
+   "file": "lcm_sg_2.npz",
+   "band": "th",
+   "lo": 4.0,
+   "hi": 8.0,
+   "stride": 4,
+   "lev": 2,
+   "m": 8,
+   "d": 90
+  },
+  {
+   "name": "sg-w-x-8-2-t.ea.lr",
+   "file": "lcm_sg_3.npz",
+   "band": "w",
+   "lo": 1.0,
+   "hi": 45.0,
+   "stride": 1,
+   "lev": 2,
+   "m": 8,
+   "d": 90
+  }
+ ],
+ "vote": 0.75,
+ "n0": 8,
+ "clip": 6.0,
+ "prior_file": "lcm_sg_prior.npz",
+ "group": "gsgtop4",
+ "fit_round": "all",
+ "builder": "scripts/k0g_fit.py"
+}

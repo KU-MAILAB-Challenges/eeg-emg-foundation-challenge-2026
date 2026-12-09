@@ -1,0 +1,8 @@
+# round sets and seed sets of the local validation (read by sim/common.py)
+modes:
+  fast:
+    proteus: [p1, p2, p3]
+    seedsets: [0, 1, 2]
+  main:
+    proteus: [p1, p2, p3, p4, p5, p6, p7, p8, p9]
+    seedsets: [0, 1, 2]

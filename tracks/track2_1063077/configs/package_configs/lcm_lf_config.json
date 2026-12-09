@@ -1,0 +1,74 @@
+{
+ "n_members": 6,
+ "lf_idx": [
+  31,
+  30,
+  32,
+  33,
+  34,
+  35,
+  29,
+  28,
+  27,
+  36,
+  37,
+  38,
+  39,
+  26,
+  25,
+  24
+ ],
+ "lf_kw": {
+  "fusion": "late",
+  "drop": 0.0,
+  "n_spat": 4,
+  "n_temp": 8,
+  "lf_weight": 0.3
+ },
+ "k_bn": 16,
+ "w_lf": 0.5,
+ "source": "submissions/sealed_v4l lcm_lf_0..5.pt (= submissions/sealed_v2_A weights_0..5)",
+ "lf_receipt": [
+  "results/jobs/final_lf_FBCNetLF_ALL_s33__4ad25da2",
+  "results/jobs/final_lf_FBCNetLF_ALL_s34__fd040fde",
+  "results/jobs/final_lf_FBCNetLF_ALL_s35__f6be055d",
+  "results/jobs/final_lfc_FBCNetLF_ALL_s33__598a525f",
+  "results/jobs/final_lfc_FBCNetLF_ALL_s34__54844b23",
+  "results/jobs/final_lfc_FBCNetLF_ALL_s35__58ead94d"
+ ],
+ "relabel_gate": false,
+ "bundle_vote_factor": 1.5,
+ "bundle_idx": {
+  "E1": [
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59
+  ],
+  "SP": [
+   60
+  ],
+  "A1": [
+   61,
+   62
+  ],
+  "C1": [
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70
+  ]
+ },
+ "seed": true,
+ "winprior2": {
+  "W": 144,
+  "gamma": 0.5
+ }
+}

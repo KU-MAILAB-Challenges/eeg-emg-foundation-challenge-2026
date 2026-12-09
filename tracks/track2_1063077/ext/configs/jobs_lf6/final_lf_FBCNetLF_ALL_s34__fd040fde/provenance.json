@@ -1,0 +1,126 @@
+{
+  "protocol_version": "2026-10-14.1",
+  "windows_manifest_sha256": "98ea8ecdfc474265008d475750239519a0b1d71bff2d046e33e7cefaefae5c4f",
+  "splits_sha256": "a5d74019b4e3ab891854d4f90e51334357fdfd41e2bd60881804f7e19b8fbbf4",
+  "fit_sessions": [
+    [
+      "P01",
+      "1"
+    ],
+    [
+      "P02",
+      "1"
+    ],
+    [
+      "P03",
+      "1"
+    ],
+    [
+      "P04",
+      "1"
+    ],
+    [
+      "P04",
+      "2"
+    ],
+    [
+      "P04",
+      "3"
+    ],
+    [
+      "P05",
+      "1"
+    ],
+    [
+      "P06",
+      "1"
+    ],
+    [
+      "P07",
+      "1"
+    ],
+    [
+      "P08",
+      "1"
+    ],
+    [
+      "P09",
+      "1"
+    ],
+    [
+      "P10",
+      "1"
+    ],
+    [
+      "P10",
+      "2"
+    ],
+    [
+      "P10",
+      "3"
+    ]
+  ],
+  "validation_sessions": [],
+  "eval_sessions": [],
+  "args": {
+    "model": "FBCNetLF",
+    "fold": "ALL",
+    "seed": 34,
+    "front": null,
+    "epochs": 30,
+    "patience": 0,
+    "lr": 0.001,
+    "wd": 0.0001,
+    "label_smoothing": 0.1,
+    "batch": 64,
+    "val_participants": 0,
+    "adapt": "none",
+    "device": "auto",
+    "no_leakage_check": true,
+    "train_align": "none",
+    "augment": "none",
+    "model_kwargs": "{\"fusion\": \"late\", \"drop\": 0.0, \"n_spat\": 4, \"n_temp\": 8, \"lf_weight\": 0.3, \"lf_channels\": [31, 30, 32, 33, 34, 35, 29, 28, 27, 36, 37, 38, 39, 26, 25, 24]}",
+    "channels": "all",
+    "extra_data": "none",
+    "crop_data": "none",
+    "fold_json": null,
+    "batch_by_session": false,
+    "dann": 0.0,
+    "bg_mix": "none",
+    "bg_p": 0.5,
+    "bg_alpha": 0.5,
+    "swa_tail": 0,
+    "swa_lr": 0.0002,
+    "swa_no_avg": false,
+    "avg_top_k": 0,
+    "pretrain_data": "none",
+    "pretrain_epochs": 15,
+    "pretrain_lr": 0.001,
+    "aux_data": "none",
+    "aux_weight": 0.5,
+    "stat_k": 16,
+    "regime_mask": false,
+    "group_dro": -1.0,
+    "windows": "official_v1",
+    "sat": "none",
+    "freeze_transferred": false
+  },
+  "front": "zscore_window",
+  "device": "cuda:0",
+  "train_align": "none",
+  "channel_subset": null,
+  "extra_sessions": [],
+  "git_commit": "00d69c4a61b3547e732ba449bb885c812a6d7a75",
+  "job": {
+    "name": "final_lf_FBCNetLF_ALL_s34",
+    "config_hash": "fd040fdec0232b6299313940d0f1e93d52006e5f0805ab9fb200aa06b806c252",
+    "attempt": "1"
+  },
+  "versions": {
+    "torch": "2.11.0+cu126",
+    "braindecode": "1.8.1",
+    "numpy": "2.5.2",
+    "sklearn": "1.9.1"
+  },
+  "model_sha256": "94809fef1ac63ed6d4de02c79f226bfc8efaf25b753346f431bc1d8e60b67e1b"
+}

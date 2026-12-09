@@ -1,0 +1,14 @@
+{
+ "enabled": true,
+ "vote": 0.5,
+ "every": 20,
+ "warm": 20,
+ "d": 20,
+ "cap": 240,
+ "maps": "lcm_rh2_maps.npz",
+ "T0": 10,
+ "hi": 0.5,
+ "prereg": "docs/prereg/S_1118.md \u00a711",
+ "kinds": "bp",
+ "t1_variant": "dbp"
+}

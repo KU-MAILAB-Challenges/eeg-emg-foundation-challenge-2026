@@ -1,0 +1,57 @@
+{
+  "name": "seedtab_r5a2_auth16_all",
+  "priority": 9,
+  "cmd": [
+    "python",
+    "-B",
+    "scripts/seed_tables_r5a2.py",
+    "run",
+    "--variant",
+    "r5a2_auth16_all"
+  ],
+  "config": {
+    "experiment": "seed tables from R5a2 member features under auth16 (user 11/17 18:20, F2n+ lever b)",
+    "script_rev": 1,
+    "variant": "r5a2_auth16_all"
+  },
+  "resource": {
+    "gpu": true,
+    "gpu_mem_gb": 8.0,
+    "cpu_workers": 0,
+    "omp_threads": 2,
+    "micro_batch": null,
+    "effective_batch": null,
+    "min_micro_batch": 1,
+    "bn_model": false,
+    "batch_key": null,
+    "mem_key": "seedtab"
+  },
+  "avoid_gpus": [
+    "GPU-b6c5b769-6f07-e059-8170-de76329433d7"
+  ],
+  "config_hash": "e1fdb58f61df4c6a61d04b12122bc2a4f51303dd40ea9152d069966c19135e5f",
+  "submitted_at": "2026-11-17T09:25:44.591562+00:00",
+  "attempt": 1,
+  "oom_retries": 0,
+  "history": [
+    {
+      "attempt": 1,
+      "exit_code": 0,
+      "gpu": "GPU-ba85975f-6ab1-3d2a-0a86-aa92a2676518",
+      "micro_batch": null,
+      "gpu_peak_mib": 1046.0,
+      "finished_at": "2026-11-17T10:02:53.885674+00:00"
+    }
+  ],
+  "need_mib": 8192.0,
+  "status": "DONE",
+  "pid": null,
+  "gpu_uuid": "GPU-ba85975f-6ab1-3d2a-0a86-aa92a2676518",
+  "started_at": "2026-11-17T09:29:10.988928+00:00",
+  "started_ts": 1794907750.9889565,
+  "log": "work/legacy/track2_local/jobs/seedtab_r5a2_auth16_all__e1fdb58f/attempt_01.log",
+  "output_dir": "work/legacy/track2_lcm/results/jobs/_u1115/seedtab_r5a2_auth16_all__e1fdb58f",
+  "local_output_dir": "work/legacy/track2_local/jobs/seedtab_r5a2_auth16_all__e1fdb58f",
+  "gpu_peak_mib": 1046.0,
+  "finished_at": "2026-11-17T10:02:54.146324+00:00"
+}
