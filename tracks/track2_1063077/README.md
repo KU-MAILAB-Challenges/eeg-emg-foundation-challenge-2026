@@ -25,10 +25,16 @@ assembly of the ZIP. `configs/file_map.csv` maps every file of the ZIP to the sc
 
 ```bash
 cd src/train
-export NEURALBENCH_CONFIG=<config.json> CUDA_VISIBLE_DEVICES=0 PY=<python of the environment>
-bash ../../configs/commands.sh                                  # steps 0 to 7 (base pipeline)
-W=<work folder> DATA=<PROTEUS BIDS root> bash ../../ext/configs/commands.sh   # step 8 (extension components)
+export NEURALBENCH_CONFIG=/absolute/path/to/neuralbench-config.json
+export CUDA_VISIBLE_DEVICES=0
+PY=/absolute/path/to/base-env/bin/python bash ../../configs/commands.sh
+
+export W=/absolute/path/to/extension-work
+export DATA=/absolute/path/to/proteus-bids
+PY=/absolute/path/to/extension-env/bin/python bash ../../ext/configs/commands.sh
 ```
+
+The [base](environment/README.md) and [extension](ext/environment/README.md) folders record their respective environments. Use absolute paths for inputs and work folders because the scripts change directories.
 
 Summary of the steps:
 
