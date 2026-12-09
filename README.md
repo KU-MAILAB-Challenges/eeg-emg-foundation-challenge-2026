@@ -7,10 +7,17 @@
 
 The team entered all three EEG tracks. The official awards page lists **Alljoined**, **Meta Brain & AI**, and **Muse** as their respective prize sponsors. **Yneuro** sponsored the cross-track award.
 
+<p align="center"><img src="assets/ku-mailab-award.svg" width="900" alt="KU_MAILAB won the cross-track award and placed 5th, 13th, and 12th across the three EEG tracks."></p>
+
+<details>
+<summary>Official challenge task illustrations</summary>
+
 <p align="center">
   <a href="https://neural-interfaces26.github.io/tracks"><img src="https://neural-interfaces26.github.io/assets/img/figures/eeg-to-img.png" width="300" alt="Official challenge illustration of image retrieval from EEG."></a>
   <a href="https://neural-interfaces26.github.io/tracks"><img src="https://neural-interfaces26.github.io/assets/img/figures/bci-track.png" width="300" alt="Official challenge illustration of EEG command decoding across sessions."></a>
 </p>
+
+</details>
 
 ## Results
 
@@ -42,3 +49,4 @@ Jun-Mo Kim · WooHyuk Choi · Yebin Choi · Chang-Min Lee
 ## Citation
 
 Cite [Neural Interfaces 2026](https://neural-interfaces26.github.io/) and the original data and models listed in each track’s manifest. Cite this repository for the team implementation once a release version is available.
+
