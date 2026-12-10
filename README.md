@@ -1,6 +1,11 @@
 # EEG/EMG Foundation Challenge 2026
 
+<picture>
+<source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-standings-2026-mobile.svg">
 <img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-standings-2026.svg" width="1080" alt="NeurIPS 2026 Brain and Body Workshop. KU_MAILAB won Yneuro’s Best all-round performance award. The team placed in the top 3.0% in EEG-to-Image (5 of 168 teams), top 4.3% in BCI Decoding (13 of 299), and top 5.8% in Sleep Onset Detection (12 of 206).">
+</picture>
+
+**Yneuro’s Best all-round performance award.** KU_MAILAB placed in the **top 6% in each of the three EEG tracks**.
 
 We entered the three EEG tracks. The tasks were retrieving viewed images from Alljoined EEG, decoding three mental commands across PROTEUS recording sessions, and predicting the time to N2 sleep from wearable Muse EEG.
 
@@ -10,11 +15,11 @@ We entered the three EEG tracks. The tasks were retrieving viewed images from Al
 
 | Track | Team standing | Team approach | Recorded score |
 | --- | :---: | --- | --- |
-| [**01 · EEG-to-Image**](tracks/track1_1056499/) · 1056499 | **Top 3.0%** (5/168) | One CogCap, one SRT and four REVE models predict DINOv2 image embeddings. Trained on about 2.0M windows using Alljoined-1.6M, auxiliary THINGS-EEG2, and a cross-device alignment map. | **0.518** top-5, public stimulus split |
-| [**02 · BCI Decoding**](tracks/track2_1063077/) · 1063077 | **Top 4.3%** (13/299) | A 79-member base ensemble with two causal alignments, label-free session adaptation and participant-specific experts. The extension adds FBCNetLF, path-signature features, RawHead v2 and a relabel gate. | **75.74%** cell-mean balanced accuracy, local replay |
+| [**01 · EEG-to-Image**](tracks/track1_1056499/) · 1056499 | **Top 3.0%** (5/168) | One CogCap, one SRT and four REVE models predict DINOv2 image embeddings. Trained on about 2.0M windows using Alljoined-1.6M, auxiliary THINGS-EEG2, and a cross-device alignment map. | **0.518** top-5 accuracy on the public stimulus split |
+| [**02 · BCI Decoding**](tracks/track2_1063077/) · 1063077 | **Top 4.3%** (13/299) | A 79-member base ensemble with two causal alignments, label-free session adaptation and participant-specific experts. The extension adds FBCNetLF, path-signature features, RawHead v2 and a relabel gate. | **75.74%** cell-mean balanced accuracy, local validation of the 53-member ensemble with personal heads |
 | [**03 · Sleep Onset Detection**](tracks/track3_1063496/) · 1063496 | **Top 5.8%** (12/206) | Twelve models estimate time to first N2 sleep from streaming Muse EEG. The ensemble combines nine distribution heads, two window models and one sequence model. | **32.07** weighted binned MAE (s), sealed evaluation |
 
-KU_MAILAB received Yneuro’s **Best all-round performance** award. The organizer’s award certificate records the team ranks. The [sealed leaderboard](https://neural-interfaces26.github.io/leaderboard.html) supplies the team counts, with each team counted once per track and the Track 1 entry under `jmokim` grouped with KU_MAILAB. Top percentages are team rank divided by the number of ranked teams.
+The organizer’s award certificate records the team ranks shown above. The score column labels its evaluation split or model. The [sealed leaderboard](https://neural-interfaces26.github.io/leaderboard.html) supplies the team counts, with each team counted once per track and the Track 1 entry under `jmokim` grouped with KU_MAILAB. Top percentages are team rank divided by the number of ranked teams.
 
 ## Run or audit the code
 
@@ -36,7 +41,9 @@ This checkout has been checked for Python and Bash syntax and configuration pars
 
 ## Team
 
-**Jun-Mo Kim · WooHyuk Choi · Yebin Choi · Chang-Min Lee · Nayun Kim · Doeun Choi**
+[Jun-Mo Kim](https://www.linkedin.com/in/jun-mo-kim-2b7163202/) (team lead) · [WooHyuk Choi](https://www.linkedin.com/in/woohyeok-choi-91b725285/) · [Yebin Choi](https://www.linkedin.com/in/yebin-choi-51601b30a/) · [Chang-Min Lee](https://www.linkedin.com/in/changmin-lee-brightjade/) · [Nayun Kim](https://www.linkedin.com/in/nayun-kim-nk/) · [Doeun Choi](https://www.linkedin.com/in/choidoeun/)
+
+For research or collaboration inquiries, [email Chang-Min Lee](mailto:lbrightjade@korea.ac.kr).
 
 ## Citation and third-party sources
 
