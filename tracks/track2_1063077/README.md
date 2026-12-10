@@ -7,6 +7,8 @@ personal classifiers. `ext/` holds the extension components with their own READM
 FBCNetLF members, path-signature members, RawHead v2, the relabel gate, the support tables of the final package and the final
 assembly of the ZIP. `configs/file_map.csv` maps every file of the ZIP to the script that produces it.
 
+[JMNet](src/train/backbone/zoo.py#L102) implements the learnable Morlet wavelet and multi-branch convolutional architecture from [Kim et al. (Expert Systems with Applications, 2024)](https://doi.org/10.1016/j.eswa.2024.123975). JMNet variants are used with both alignment paths and provide three of the four expert models for each training participant. See the [inference description](ext/configs/zip/README_package.md#method-inference-per-session-causal-and-label-free) for their role in adaptation and routing.
+
 ## 1. Prerequisites
 
 - Hardware: one GPU with 24 GB (original runs: RTX 4090 and L40; one process per GPU), 8 or more CPU cores, 64 GB RAM.
