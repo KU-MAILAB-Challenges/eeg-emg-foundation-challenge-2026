@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="730" height="263" viewBox="0 0 730 263">
+<title id="title">2026 EEG challenge methods</title><desc id="desc">01: Alljoined, THINGS-EEG2 to Six encoders, DINOv2 alignment to Viewed image, Ranked candidates. 02: PROTEUS, Across sessions to Causal alignment, Ensemble + experts to Mental command, One of three classes. 03: Public PSG, Muse EEG to 12-model ensemble, Pooled distributions to Time to first N2, Weighted median</desc>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><rect x="0" y="0" width="730" height="263" rx="12" fill="#f8f9fb"/>
+<text x="79" y="36" font-size="17" fill="#443d83" font-weight="730">Training data</text>
+<text x="300" y="36" font-size="17" fill="#443d83" font-weight="730">Model</text>
+<text x="517" y="36" font-size="17" fill="#443d83" font-weight="730">Prediction</text>
+<rect x="14" y="49" width="702" height="58" rx="6" fill="#ffffff"/>
+<rect x="24" y="61" width="42" height="33" rx="5" fill="#f1eef9"/>
+<text x="34" y="83" font-size="16" fill="#443d83" font-weight="750">01</text>
+<text x="79" y="72" font-size="19" fill="#141b29" font-weight="700">Alljoined</text>
+<text x="79" y="93" font-size="16" fill="#445269" font-weight="500">THINGS-EEG2</text>
+<text x="300" y="72" font-size="19" fill="#141b29" font-weight="700">Six encoders</text>
+<text x="300" y="93" font-size="16" fill="#445269" font-weight="500">DINOv2 alignment</text>
+<text x="517" y="72" font-size="19" fill="#141b29" font-weight="700">Viewed image</text>
+<text x="517" y="93" font-size="16" fill="#445269" font-weight="500">Ranked candidates</text>
+<path d="M268 78h16m-5 -5l5 5-5 5" fill="none" stroke="#78849a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485 78h16m-5 -5l5 5-5 5" fill="none" stroke="#78849a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="114" width="702" height="58" rx="6" fill="#ffffff"/>
+<rect x="24" y="126" width="42" height="33" rx="5" fill="#f1eef9"/>
+<text x="34" y="148" font-size="16" fill="#443d83" font-weight="750">02</text>
+<text x="79" y="137" font-size="19" fill="#141b29" font-weight="700">PROTEUS</text>
+<text x="79" y="158" font-size="16" fill="#445269" font-weight="500">Across sessions</text>
+<text x="300" y="137" font-size="19" fill="#141b29" font-weight="700">Causal alignment</text>
+<text x="300" y="158" font-size="16" fill="#445269" font-weight="500">Ensemble + experts</text>
+<text x="517" y="137" font-size="19" fill="#141b29" font-weight="700">Mental command</text>
+<text x="517" y="158" font-size="16" fill="#445269" font-weight="500">One of three classes</text>
+<path d="M268 143h16m-5 -5l5 5-5 5" fill="none" stroke="#78849a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485 143h16m-5 -5l5 5-5 5" fill="none" stroke="#78849a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="14" y="179" width="702" height="58" rx="6" fill="#ffffff"/>
+<rect x="24" y="191" width="42" height="33" rx="5" fill="#f1eef9"/>
+<text x="34" y="213" font-size="16" fill="#443d83" font-weight="750">03</text>
+<text x="79" y="202" font-size="19" fill="#141b29" font-weight="700">Public PSG</text>
+<text x="79" y="223" font-size="16" fill="#445269" font-weight="500">Muse EEG</text>
+<text x="300" y="202" font-size="19" fill="#141b29" font-weight="700">12-model ensemble</text>
+<text x="300" y="223" font-size="16" fill="#445269" font-weight="500">Pooled distributions</text>
+<text x="517" y="202" font-size="19" fill="#141b29" font-weight="700">Time to first N2</text>
+<text x="517" y="223" font-size="16" fill="#445269" font-weight="500">Weighted median</text>
+<path d="M268 208h16m-5 -5l5 5-5 5" fill="none" stroke="#78849a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M485 208h16m-5 -5l5 5-5 5" fill="none" stroke="#78849a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
