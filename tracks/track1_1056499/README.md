@@ -1,10 +1,16 @@
-# Track 1 (EEG to image), submission 1056499 — KU_MAILAB
+# Track 1 · EEG-to-Image Retrieval
 
-Submitted ZIP: `jm_ens6t2_20261115.zip` (sha256 `47a7e73418ed48dd5501c5cb22da62699d4f26949ce1076c9fe0c82f964d44f5`).
-The model is an ensemble of six networks. Each maps a 32-channel x 120-sample window to a 1536-d vector; the six
-L2-normalised outputs are summed with equal weights.
+**Award-certificate rank: 5th.** The [sealed leaderboard](https://neural-interfaces26.github.io/leaderboard.html) reports **0.001368** subject-aggregated top-5 accuracy for the team’s `jmokim` entry. On the public Alljoined stimulus split, the submitted model scored **51.8%** top-5 in the [local audit](#reproduction-check-2026-11-28).
 
-The [SRT member](src/train/srt_track1.py) adapts the Semantic Region-aware Transformer from [SeeEEG (ICCV Workshops 2025)](https://doi.org/10.1109/ICCVW69036.2025.00506). It groups the 32 Alljoined electrodes into 13 nonempty regions and projects the electrode- and region-level representation into the competition’s DINOv2 image space.
+Submission **1056499** · `jm_ens6t2_20261115.zip` (SHA-256 `47a7e73418ed48dd5501c5cb22da62699d4f26949ce1076c9fe0c82f964d44f5`)
+
+## Method
+
+[![Track 1 method. Six EEG encoders learn the DINOv2 image space with contrastive alignment and a same-participant push-apart penalty. THINGS-EEG2 is aligned to Alljoined before training.](figures/eeg-image-method.png)](figures/eeg-image-method.png)
+
+- **MAILAB’s SRT encoder.** The [Track 1 implementation](src/train/srt_track1.py) adapts the Semantic Region-aware Transformer from [SeeEEG (ICCV Workshops 2025)](https://doi.org/10.1109/ICCVW69036.2025.00506). It groups the 32 Alljoined electrodes into 13 regions and projects electrode- and region-level features into the 1,536-dimensional DINOv2 image space.
+- **Cross-device training and contrastive alignment.** We combine Alljoined-1.6M (20 participants) and device-aligned THINGS-EEG2 (10 participants). Multi-positive InfoNCE aligns EEG with the corresponding image embedding. The push-apart penalty discourages excess similarity among embeddings of different images from the same participant.
+- **Six encoders at inference.** One CogCap, one SRT and four pretrained REVE variants each encode a 32-channel, 120-sample window. Their L2-normalised outputs are summed with equal weights and used to rank candidate images by cosine similarity.
 
 ## Folder layout
 

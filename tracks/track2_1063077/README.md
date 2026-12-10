@@ -1,13 +1,22 @@
-# Track 02 (BCI decoding), submission 1063077 — KU_MAILAB
+# Track 2 · Cross-Session BCI Decoding
 
-Submitted ZIP: `PROTEUS_wgkh1s_rlg_dbp_w144_jm.zip` (324,868,054 bytes, sha256 `325c554357ea6b163819d718f7a8c878b40c08f566c2c4a7ee104025dc342d04`).
-The pipeline has two components. The top level of this folder holds the base pipeline: the 79-member ensemble on two causal
-alignments, the label-free per-session adaptation, participant identification, routing/support tables, personal experts and
-personal classifiers. `ext/` holds the extension components with their own README, commands, environment and manifest: six
-FBCNetLF members, path-signature members, RawHead v2, the relabel gate, the support tables of the final package and the final
-assembly of the ZIP. `configs/file_map.csv` maps every file of the ZIP to the script that produces it.
+**Award-certificate rank: 13th.** The [sealed leaderboard export](https://github.com/neural-interfaces26/neural-interfaces26.github.io/blob/5655fa5a159fa269ef9944440ccd34c825208c71/exports/leaderboard/leaderboard.csv) reports **0.839** cell-mean balanced accuracy. The 53-member base configuration with personal heads scored **75.74%** in [local validation](ext/configs/zip/README_package.md#validation-and-verification).
 
-[JMNet](src/train/backbone/zoo.py#L102) implements the learnable Morlet wavelet and multi-branch convolutional architecture from [Kim et al. (Expert Systems with Applications, 2024)](https://doi.org/10.1016/j.eswa.2024.123975). JMNet variants are used with both alignment paths and provide three of the four expert models for each training participant. See the [inference description](ext/configs/zip/README_package.md#method-inference-per-session-causal-and-label-free) for their role in adaptation and routing.
+Submission **1063077** · `PROTEUS_wgkh1s_rlg_dbp_w144_jm.zip` (324,868,054 bytes, SHA-256 `325c554357ea6b163819d718f7a8c878b40c08f566c2c4a7ee104025dc342d04`)
+
+## Method
+
+The task is to classify motor imagery, mental subtraction or word generation from four-second, 41-channel PROTEUS EEG windows across participants and sessions.
+
+[![JMNet backbone. A learnable Morlet wavelet filter bank feeds local and global feature branches, which are fused to predict one of three EEG classes.](figures/jmnet-backbone.png)](figures/jmnet-backbone.png)
+
+*Architecture adapted in the award presentation from [Kim et al., Expert Systems with Applications, 2024](https://doi.org/10.1016/j.eswa.2024.123975).*
+
+- **JMNet on both alignment paths.** The [MAILAB backbone](src/train/backbone/zoo.py#L102) uses learnable Morlet filters and local and global spatio-spectral-temporal branches. JMNet variants contribute to the 79-member base ensemble on both Euclidean and log-Euclidean alignment paths. The [final extension](ext/README.md) adds six FBCNetLF votes, four path-signature votes and one RawHead v2 vote.
+- **Online session adaptation.** Alignment and batch normalization update as EEG windows arrive. The ensemble’s predictions provide pseudo-labels to update prototypes and session heads.
+- **Participant-aware routing.** When the stream matches a participant from public training data, the final system mixes in four participant-specific experts, three of them JMNet variants, and seeds session heads from stored public-training features and labels. Other sessions use the general ensemble with online adaptation and consensus relabelling. The [submitted system’s data and method declaration](ext/configs/zip/README_package.md#c-data-and-method-declaration) gives the exact rules.
+
+The main folder holds the base pipeline. `ext/` contains the added models, routing support tables and final assembly. [`configs/file_map.csv`](configs/file_map.csv) maps the submitted files to their producing scripts.
 
 ## 1. Prerequisites
 

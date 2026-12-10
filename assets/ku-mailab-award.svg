@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 435" role="img" aria-labelledby="title desc">
-<title id="title">KU_MAILAB — Best all-round performance</title><desc id="desc">NeurIPS 2026 Competition Track. EEG-to-Image fifth, BCI Decoding thirteenth, Sleep Onset twelfth.</desc>
+<title id="title">KU_MAILAB — Best all-round performance</title><desc id="desc">Yneuro cross-track award at NeurIPS 2026. Award-certificate team ranks: EEG-to-Image fifth, BCI Decoding thirteenth, Sleep Onset twelfth.</desc>
 <rect x="0" y="0" width="1200" height="435" rx="26" fill="#101d2d"/>
 <g font-family="system-ui,sans-serif">
 <text x="51" y="52" font-size="21" font-weight="700" letter-spacing="1.1" fill="#80e7d8">KU_MAILAB · EEG/EMG FOUNDATION CHALLENGE 2026</text>
 <text x="50" y="115" font-size="56" font-weight="700" fill="#f2f7fa">Best all-round performance</text>
-<text x="53" y="155" font-size="24" fill="#b6c6d9">Yneuro cross-track team award · NeurIPS 2026 Competition Track</text>
+<text x="53" y="155" font-size="24" fill="#b6c6d9">Yneuro cross-track team award · NeurIPS 2026 Brain and Body Workshop</text>
 <g fill="#182a40" stroke="#344a64" stroke-width="2"><rect x="52" y="194" width="345" height="180" rx="16"/><rect x="427" y="194" width="345" height="180" rx="16"/><rect x="802" y="194" width="345" height="180" rx="16"/></g>
 <g fill="#f2f7fa" font-weight="700" font-size="25"><text x="79" y="235">EEG-to-Image</text><text x="454" y="235">BCI Decoding</text><text x="829" y="235">Sleep Onset</text></g>
 <g font-size="50" font-weight="700"><text x="79" y="298" fill="#8de7da">5th</text><text x="454" y="298" fill="#a1c0fa">13th</text><text x="829" y="298" fill="#e3bcf6">12th</text></g>

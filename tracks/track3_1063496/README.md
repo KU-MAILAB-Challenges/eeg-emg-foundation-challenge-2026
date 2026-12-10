@@ -1,31 +1,18 @@
-# Track 03 (sleep onset): method description and audit bundle
+# Track 3 · Sleep Onset Prediction
 
-This folder describes our final submission `c16_pdl_ready.zip` (sealed W-bMAE 32.07) and contains the code, configurations and instructions to reproduce it. Section 1 explains the method; the other sections give the details.
+**Award-certificate rank: 12th.** The [sealed leaderboard export](https://github.com/neural-interfaces26/neural-interfaces26.github.io/blob/5655fa5a159fa269ef9944440ccd34c825208c71/exports/leaderboard/leaderboard.csv) reports **32.07 s** seen/unseen macro weighted binned mean absolute error (W-bMAE).
+
+Submission **1063496** · `c16_pdl_ready.zip`
 
 ## 1. Method
-### Idea
 
-Every five seconds the model has to say how long it will take until the first N2 epoch. The EEG rarely allows one exact answer: similar drowsy EEG can be followed by N2 after one minute or after ten. We therefore answer in two steps.
+The system estimates the time to the first N2 sleep epoch every five seconds from streaming wearable EEG.
 
-1. **Estimate a distribution.** Each of twelve models (the members) gives a probability distribution over the time left until N2, on 121 bins of 5 s from 0 s to "600 s or more". The logarithms of the twelve distributions are averaged with fixed weights, which gives one distribution.
-2. **Choose the answer for the metric.** W-bMAE is a weighted absolute error, so the best single answer is a weighted median of the distribution. The reading table gives every bin its weight in the metric and takes the training loss weights out. The correction table rescales the distribution; its multipliers are fitted so that, in each range of elapsed time, the pool's average matches a statistical prior observed in the training data (section 6).
+[![Track 3 method. Public polysomnography pretraining transfers to Muse EEG. Window, context and full-stream models provide time-to-N2 distributions for a weighted median prediction.](figures/sleep-onset-method.png)](figures/sleep-onset-method.png)
 
-At each window:
-
-```
-last 60 s --> EEGNeX, SPaRCNet, TCFormer --> 9 context heads ---------------+
-              (the heads also use 104 spectral values of the window,        |
-               the elapsed window count and the earlier windows)            |
-last 60 s --> ContraWR, AttnSleep (the two window models) ------------------+
-45 values per window and the elapsed window count --> GRU ------------------+
-(40 EEG measures, 5 sleep-stage probabilities)                              |
-                                                                            v
-                weighted mean of the twelve log distributions = one distribution
-                                                                            v
-                                            x reading table x correction table
-                                                                            v
-                                            weighted median = answer in seconds
-```
+- **PSG-to-Muse transfer.** Pretrain on PhysioNet 2018 and HMC polysomnography (PSG) mapped to Muse-like channels. Fine-tune on Muse EEG with temporal stretching. Train causal context heads on frozen encoders using Muse and PSG streams, distributional TD(λ) and random front cropping.
+- **Three time scales.** Two window models read the last 60 seconds, nine context heads model several minutes of preceding EEG, and one GRU with attention tracks the observed stream using band power, sleep-stage probabilities and other EEG features.
+- **Probabilistic prediction.** The twelve models each predict 121 five-second bins through “600 seconds or longer.” The pipeline pools the log distributions, applies the reading and correction tables, and returns the weighted median. See [targets, tables and calibration](#6-targets-tables-and-calibration).
 
 ### Members
 
