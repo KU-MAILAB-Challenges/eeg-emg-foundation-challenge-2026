@@ -1,14 +1,18 @@
 # EEG/EMG Foundation Challenge 2026
 
-## Award winner · Best all-round performance
+<picture>
+<source media="(max-width: 640px)" srcset="assets/challenge-hero-mobile.webp">
+<img src="assets/challenge-hero.webp" width="1080" alt="Award winner at the NeurIPS 2026 Brain and Body Workshop. KU_MAILAB won Yneuro’s US$2,000 Best all-round performance award. Award-certificate ranks: 5th in EEG-to-Image Retrieval, 13th in Cross-Session BCI Decoding, and 12th in Sleep Onset Prediction.">
+</picture>
 
-**KU_MAILAB won Yneuro’s US$2,000 cross-track award.** [Award criteria](https://neural-interfaces26.github.io/prizes.html) · [Foundation Models for the Brain and Body workshop at NeurIPS 2026](https://brainbodyfm-workshop.github.io/)
+**KU_MAILAB won Yneuro’s US$2,000 Best all-round performance award**, which recognizes combined performance across tracks. The EEG/EMG challenge at the **NeurIPS 2026 Foundation Models for the Brain and Body workshop** spans four tracks and a **US$20,000 prize pool**. [Official challenge](https://neural-interfaces26.github.io/) · [Prize program](https://neural-interfaces26.github.io/prizes.html) · [Workshop](https://brainbodyfm-workshop.github.io/)
 
-<img src="assets/ku-mailab-award.svg" width="1080" alt="KU_MAILAB won Yneuro’s Best all-round performance award. Award-certificate team ranks: 5th in EEG-to-Image Retrieval, 13th in Cross-Session BCI Decoding, and 12th in Sleep Onset Prediction.">
+<picture>
+<source media="(max-width: 640px)" srcset="assets/challenge-partners-mobile.webp">
+<img src="assets/challenge-partners.webp" width="1080" alt="Challenge hosts: Yneuro, Inria and UC San Diego. Track prize sponsors: Alljoined for EEG-to-image, Meta FAIR Brain and AI for BCI decoding, Muse for sleep onset and Meta Reality Labs for EMG-to-pose.">
+</picture>
 
-We adapted two MAILAB models for the challenge, **SRT** for EEG-to-image retrieval and **JMNet** for cross-session BCI decoding. Our third entry predicted sleep onset from wearable EEG.
-
-[Official&nbsp;challenge](https://neural-interfaces26.github.io/)&emsp;[Tracks&nbsp;and&nbsp;data](https://neural-interfaces26.github.io/tracks)&emsp;[Awards](https://neural-interfaces26.github.io/prizes)&emsp;[Competition&nbsp;kit](https://github.com/neural-interfaces26/2026-competition)&emsp;[2025&nbsp;team&nbsp;repository](https://github.com/KU-MAILAB-Challenges/eeg-foundation-challenge-2025)
+Yneuro, Inria and UC San Diego hosted the challenge. The track prize sponsors were Alljoined, Meta FAIR Brain & AI, Muse and Meta Reality Labs. [Challenge organizers](https://neural-interfaces26.github.io/organizers.html) · [Track sponsors and prizes](https://neural-interfaces26.github.io/prizes.html)
 
 ## Results
 
@@ -18,7 +22,7 @@ We adapted two MAILAB models for the challenge, **SRT** for EEG-to-image retriev
 | [Cross-Session BCI Decoding](tracks/track2_1063077/) | **13th** | **0.839** cell-mean balanced accuracy |
 | [Sleep Onset Prediction](tracks/track3_1063496/) | **12th** | **32.07 s** seen/unseen macro W-bMAE |
 
-Team ranks follow the organizer-issued award certificate. Scores come from the [organizer’s sealed leaderboard export](https://github.com/neural-interfaces26/neural-interfaces26.github.io/blob/5655fa5a159fa269ef9944440ccd34c825208c71/exports/leaderboard/leaderboard.csv). The public board lists entries by participant and includes the Track 1 result under `jmokim`. Public-split and local validation scores are reported in the track READMEs.
+Team ranks follow the organizer-issued award certificate. The public board lists entries by participant and includes the Track 1 result under `jmokim`. The track READMEs report public-split and local validation scores. [Sealed leaderboard scores](https://github.com/neural-interfaces26/neural-interfaces26.github.io/blob/5655fa5a159fa269ef9944440ccd34c825208c71/exports/leaderboard/leaderboard.csv)
 
 ## Methods and lab contributions
 
@@ -42,7 +46,7 @@ We pretrained on public polysomnography (PSG) recordings mapped to Muse-like cha
 
 ## Run or audit the code
 
-Each track has its own source, configurations, environment requirements and a manifest. **The repository contains no EEG recordings or model checkpoints.** The original training and audit records are documented with the track instructions. Use trusted local checkpoints and submission packages for replay.
+Each track has its own source, configurations, environment requirements and a manifest. Obtain the EEG recordings and checkpoints separately, and use trusted local artifacts for replay. [Official tracks and data](https://neural-interfaces26.github.io/tracks.html) · [Competition kit](https://github.com/neural-interfaces26/2026-competition)
 
 | Track | Run instructions | What you need |
 | --- | --- | --- |
@@ -52,12 +56,6 @@ Each track has its own source, configurations, environment requirements and a ma
 
 This checkout has been checked for Python and Bash syntax and configuration parsing. Synthetic CPU checks also exercised the CogCap encoder, Track 2 posterior operations, and a sleep-onset model. The end-to-end training and sealed evaluations have not been repeated from this checkout.
 
-## Challenge organizers and sponsors
-
-<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/2026-partners.svg" width="1000" alt="Challenge hosts: Yneuro, Inria and UC San Diego. EEG track prize sponsors: Alljoined, Meta FAIR Brain &amp; AI and Muse.">
-
-[Organizers](https://neural-interfaces26.github.io/organizers)&emsp;[Prize&nbsp;sponsors](https://neural-interfaces26.github.io/prizes)&emsp;[Brain&nbsp;and&nbsp;Body&nbsp;Workshop](https://brainbodyfm-workshop.github.io/)
-
 ## Team
 
 [Jun-&#8288;Mo&nbsp;Kim](https://www.linkedin.com/in/jun-mo-kim-2b7163202/)&nbsp;(team&nbsp;lead)&emsp;[WooHyuk&nbsp;Choi](https://www.linkedin.com/in/woohyeok-choi-91b725285/)&emsp;[Yebin&nbsp;Choi](https://www.linkedin.com/in/yebin-choi-51601b30a/)&emsp;[Chang-&#8288;Min&nbsp;Lee](https://www.linkedin.com/in/changmin-lee-brightjade/)&emsp;[Nayun&nbsp;Kim](https://www.linkedin.com/in/nayun-kim-nk/)&emsp;[Doeun&nbsp;Choi](https://www.linkedin.com/in/choidoeun/)
@@ -65,3 +63,5 @@ This checkout has been checked for Python and Bash syntax and configuration pars
 ## Citation and third-party sources
 
 Cite [Neural Interfaces 2026](https://neural-interfaces26.github.io/) and the data and model sources listed in each track manifest. See the [third-party notes](docs/third-party.md) for versions and terms.
+
+[2025 team repository](https://github.com/KU-MAILAB-Challenges/eeg-foundation-challenge-2025)
