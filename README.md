@@ -1,6 +1,8 @@
 # EEG/EMG Foundation Challenge 2026
 
-<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-standing-2026.svg" width="1080" alt="NeurIPS 2026 Brain and Body Workshop. KU_MAILAB won Yneuro’s Best all-round performance award. The team placed in the top 3.0% in EEG-to-Image (5 of 168 teams), top 4.3% in BCI Decoding (13 of 299), and top 5.8% in Sleep Onset Detection (12 of 206).">
+<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-standings-2026.svg" width="1080" alt="NeurIPS 2026 Brain and Body Workshop. KU_MAILAB won Yneuro’s Best all-round performance award. The team placed in the top 3.0% in EEG-to-Image (5 of 168 teams), top 4.3% in BCI Decoding (13 of 299), and top 5.8% in Sleep Onset Detection (12 of 206).">
+
+We entered the three EEG tracks. The tasks were retrieving viewed images from Alljoined EEG, decoding three mental commands across PROTEUS recording sessions, and predicting the time to N2 sleep from wearable Muse EEG.
 
 [Official challenge](https://neural-interfaces26.github.io/) · [Tracks and data](https://neural-interfaces26.github.io/tracks) · [Awards](https://neural-interfaces26.github.io/prizes) · [Competition kit](https://github.com/neural-interfaces26/2026-competition) · [2025 team repository](https://github.com/KU-MAILAB-Challenges/eeg-foundation-challenge-2025)
 
@@ -10,7 +12,7 @@
 | --- | :---: | --- | --- |
 | [**01 · EEG-to-Image**](tracks/track1_1056499/) · 1056499 | **Top 3.0%** (5/168) | One CogCap, one SRT and four REVE models predict DINOv2 image embeddings. Trained on about 2.0M windows using Alljoined-1.6M, auxiliary THINGS-EEG2, and a cross-device alignment map. | **0.518** top-5, public stimulus split |
 | [**02 · BCI Decoding**](tracks/track2_1063077/) · 1063077 | **Top 4.3%** (13/299) | A 79-member base ensemble with two causal alignments, label-free session adaptation and participant-specific experts. The extension adds FBCNetLF, path-signature features, RawHead v2 and a relabel gate. | **75.74%** cell-mean balanced accuracy, local replay |
-| [**03 · Sleep Onset Detection**](tracks/track3_1063496/) · 1063496 | **Top 5.8%** (12/206) | Twelve models estimate time to first N2 sleep from streaming Muse EEG. The ensemble combines nine distribution heads, two window models and one sequence model. | **32.07** weighted balanced MAE, sealed evaluation |
+| [**03 · Sleep Onset Detection**](tracks/track3_1063496/) · 1063496 | **Top 5.8%** (12/206) | Twelve models estimate time to first N2 sleep from streaming Muse EEG. The ensemble combines nine distribution heads, two window models and one sequence model. | **32.07** weighted binned MAE (s), sealed evaluation |
 
 KU_MAILAB received Yneuro’s **Best all-round performance** award. The organizer’s award certificate records the team ranks. The [sealed leaderboard](https://neural-interfaces26.github.io/leaderboard.html) supplies the team counts, with each team counted once per track and the Track 1 entry under `jmokim` grouped with KU_MAILAB. Top percentages are team rank divided by the number of ranked teams.
 
@@ -24,7 +26,7 @@ Each track has its own source, configurations, environment requirements and a ma
 | **02** | [Setup and training](tracks/track2_1063077/README.md#2-commands) · [Base commands](tracks/track2_1063077/configs/commands.sh) · [Extension commands](tracks/track2_1063077/ext/configs/commands.sh) | PROTEUS BIDS, the pinned kit and the two documented environments. Build the base before the extension. |
 | **03** | [Setup and training](tracks/track3_1063496/README.md#3-rebuilding-the-submission) · [Job list](tracks/track3_1063496/configs/jobs_all.txt) · [Manifest](tracks/track3_1063496/manifest.csv) | Muse and the specified PSG data, the pinned kit and the GSSC dependency. Regenerate the correction table as part of training. |
 
-This weight-free release has been checked for Python and Bash syntax and configuration parsing. Synthetic CPU checks also exercised the CogCap encoder, Track 2 posterior operations, and a sleep-onset model. The end-to-end training and sealed evaluations have not been repeated from this checkout.
+This checkout has been checked for Python and Bash syntax and configuration parsing. Synthetic CPU checks also exercised the CogCap encoder, Track 2 posterior operations, and a sleep-onset model. The end-to-end training and sealed evaluations have not been repeated from this checkout.
 
 ## Challenge organizers and sponsors
 
