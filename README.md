@@ -23,7 +23,10 @@ The organizer’s award certificate records the team ranks. The [sealed leaderbo
 
 ## Methods
 
+<picture>
+<source media="(max-width: 640px)" srcset="https://github.com/KU-MAILAB-Challenges/eeg-emg-foundation-challenge-2026/raw/main/docs/assets/method-overview-mobile.svg">
 <img src="docs/assets/method-overview.svg" width="860" alt="Three EEG decoding pipelines. Track 1 aligns a six-encoder ensemble to image embeddings. Track 2 uses causal alignment and personal experts to decode commands. Track 3 adapts public PSG models to Muse, then pools distributions to predict time to N2.">
+</picture>
 
 - **Track 1 · EEG-to-Image.** We mapped auxiliary THINGS-EEG2 training windows into the Alljoined device space, then trained six EEG encoders (CogCap, SRT and four REVE variants) to predict DINOv2 image embeddings. The ensemble ranks candidate images from one EEG window. The audit rebuild with the original map reached **51.7% top-5** on the same public split. [Method and checks](tracks/track1_1056499/README.md#reproduction-check-2026-11-28)
 - **Track 2 · BCI Decoding.** We used two causal alignment methods and label-free session adaptation on PROTEUS. A 79-member base ensemble combines general models with routing to participant-specific experts. The final package adds FBCNetLF, path-signature, RawHead v2 and relabel-gate components. The audit rebuild matched **99.96% of the submitted model’s decisions** on public training windows. [Pipeline and checks](tracks/track2_1063077/README.md#4-how-to-verify)
@@ -49,7 +52,7 @@ This checkout has been checked for Python and Bash syntax and configuration pars
 
 ## Team
 
-[Jun-Mo&nbsp;Kim](https://www.linkedin.com/in/jun-mo-kim-2b7163202/)&nbsp;(team&nbsp;lead)&emsp;[WooHyuk&nbsp;Choi](https://www.linkedin.com/in/woohyeok-choi-91b725285/)&emsp;[Yebin&nbsp;Choi](https://www.linkedin.com/in/yebin-choi-51601b30a/)&emsp;[Chang-Min&nbsp;Lee](https://www.linkedin.com/in/changmin-lee-brightjade/)&emsp;[Nayun&nbsp;Kim](https://www.linkedin.com/in/nayun-kim-nk/)&emsp;[Doeun&nbsp;Choi](https://www.linkedin.com/in/choidoeun/)
+[Jun-&#8288;Mo&nbsp;Kim](https://www.linkedin.com/in/jun-mo-kim-2b7163202/)&nbsp;(team&nbsp;lead)&emsp;[WooHyuk&nbsp;Choi](https://www.linkedin.com/in/woohyeok-choi-91b725285/)&emsp;[Yebin&nbsp;Choi](https://www.linkedin.com/in/yebin-choi-51601b30a/)&emsp;[Chang-&#8288;Min&nbsp;Lee](https://www.linkedin.com/in/changmin-lee-brightjade/)&emsp;[Nayun&nbsp;Kim](https://www.linkedin.com/in/nayun-kim-nk/)&emsp;[Doeun&nbsp;Choi](https://www.linkedin.com/in/choidoeun/)
 
 ## Citation and third-party sources
 
