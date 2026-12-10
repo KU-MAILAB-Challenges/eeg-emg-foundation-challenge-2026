@@ -1,18 +1,18 @@
 # EEG/EMG Foundation Challenge 2026
 
-<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-results-2026.svg" width="1080" alt="NeurIPS 2026 Brain and Body Workshop. KU_MAILAB won Yneuro’s Best all-round performance award. The team placed 5th in EEG-to-Image, 13th in BCI Decoding, and 12th in Sleep Onset Detection.">
+<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-standing-2026.svg" width="1080" alt="NeurIPS 2026 Brain and Body Workshop. KU_MAILAB won Yneuro’s Best all-round performance award. The team placed in the top 3.0% in EEG-to-Image (5 of 168 teams), top 4.3% in BCI Decoding (13 of 299), and top 5.8% in Sleep Onset Detection (12 of 206).">
 
 [Official challenge](https://neural-interfaces26.github.io/) · [Tracks and data](https://neural-interfaces26.github.io/tracks) · [Awards](https://neural-interfaces26.github.io/prizes) · [Competition kit](https://github.com/neural-interfaces26/2026-competition) · [2025 team repository](https://github.com/KU-MAILAB-Challenges/eeg-foundation-challenge-2025)
 
 ## Results and methods
 
-| Track | Rank | Team approach | Recorded score |
+| Track | Team standing | Team approach | Recorded score |
 | --- | :---: | --- | --- |
-| [**01 · EEG-to-Image**](tracks/track1_1056499/) · 1056499 | **5th** | One CogCap, one SRT and four REVE models predict DINOv2 image embeddings. Trained on about 2.0M windows using Alljoined-1.6M, auxiliary THINGS-EEG2, and a cross-device alignment map. | **0.518** top-5, public stimulus split |
-| [**02 · BCI Decoding**](tracks/track2_1063077/) · 1063077 | **13th** | A 79-member base ensemble with two causal alignments, label-free session adaptation and participant-specific experts. The extension adds FBCNetLF, path-signature features, RawHead v2 and a relabel gate. | **75.74%** cell-mean balanced accuracy, local replay |
-| [**03 · Sleep Onset Detection**](tracks/track3_1063496/) · 1063496 | **12th** | Twelve models estimate time to first N2 sleep from streaming Muse EEG. The ensemble combines nine distribution heads, two window models and one sequence model. | **32.07** weighted balanced MAE, sealed evaluation |
+| [**01 · EEG-to-Image**](tracks/track1_1056499/) · 1056499 | **Top 3.0%** (5/168) | One CogCap, one SRT and four REVE models predict DINOv2 image embeddings. Trained on about 2.0M windows using Alljoined-1.6M, auxiliary THINGS-EEG2, and a cross-device alignment map. | **0.518** top-5, public stimulus split |
+| [**02 · BCI Decoding**](tracks/track2_1063077/) · 1063077 | **Top 4.3%** (13/299) | A 79-member base ensemble with two causal alignments, label-free session adaptation and participant-specific experts. The extension adds FBCNetLF, path-signature features, RawHead v2 and a relabel gate. | **75.74%** cell-mean balanced accuracy, local replay |
+| [**03 · Sleep Onset Detection**](tracks/track3_1063496/) · 1063496 | **Top 5.8%** (12/206) | Twelve models estimate time to first N2 sleep from streaming Muse EEG. The ensemble combines nine distribution heads, two window models and one sequence model. | **32.07** weighted balanced MAE, sealed evaluation |
 
-The ranks are recorded in the organizer-issued winner’s certificate. The recorded scores come from three evaluation settings. Track 1’s public stimulus score and Track 2’s local replay score are shown alongside the sealed Track 3 result with their split labels.
+KU_MAILAB received Yneuro’s **Best all-round performance** award. The organizer’s award certificate records the team ranks. The [sealed leaderboard](https://neural-interfaces26.github.io/leaderboard.html) supplies the team counts, with each team counted once per track and the Track 1 entry under `jmokim` grouped with KU_MAILAB. Top percentages are team rank divided by the number of ranked teams.
 
 ## Run or audit the code
 
