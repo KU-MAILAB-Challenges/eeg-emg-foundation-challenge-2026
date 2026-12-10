@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="328" height="255" viewBox="0 0 328 255">
+<title id="title">2026 EEG challenge methods</title><desc id="desc">01: Viewed-image retrieval using Alljoined + THINGS-EEG2 and Six encoders aligned to DINOv2. 02: Mental-command decoding using PROTEUS across sessions and Causal alignment + personal experts. 03: Time to first N2 sleep using Public PSG + wearable Muse EEG and 12 models + weighted median</desc>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><rect x="0" y="0" width="328" height="255" rx="12" fill="#f8f9fb"/>
+<rect x="10" y="13" width="308" height="68" rx="6" fill="#ffffff"/>
+<rect x="17" y="23" width="33" height="27" rx="5" fill="#f1eef9"/>
+<text x="24" y="41" font-size="13" fill="#443d83" font-weight="750">01</text>
+<text x="61" y="34" font-size="17" fill="#141b29" font-weight="720">Viewed-image retrieval</text>
+<text x="61" y="53" font-size="14" fill="#445269" font-weight="500">Alljoined + THINGS-EEG2</text>
+<text x="61" y="71" font-size="14" fill="#443d83" font-weight="620">Six encoders aligned to DINOv2</text>
+<rect x="10" y="90" width="308" height="68" rx="6" fill="#ffffff"/>
+<rect x="17" y="100" width="33" height="27" rx="5" fill="#f1eef9"/>
+<text x="24" y="118" font-size="13" fill="#443d83" font-weight="750">02</text>
+<text x="61" y="111" font-size="17" fill="#141b29" font-weight="720">Mental-command decoding</text>
+<text x="61" y="130" font-size="14" fill="#445269" font-weight="500">PROTEUS across sessions</text>
+<text x="61" y="148" font-size="14" fill="#443d83" font-weight="620">Causal alignment + personal experts</text>
+<rect x="10" y="167" width="308" height="68" rx="6" fill="#ffffff"/>
+<rect x="17" y="177" width="33" height="27" rx="5" fill="#f1eef9"/>
+<text x="24" y="195" font-size="13" fill="#443d83" font-weight="750">03</text>
+<text x="61" y="188" font-size="17" fill="#141b29" font-weight="720">Time to first N2 sleep</text>
+<text x="61" y="207" font-size="14" fill="#445269" font-weight="500">Public PSG + wearable Muse EEG</text>
+<text x="61" y="225" font-size="14" fill="#443d83" font-weight="620">12 models + weighted median</text></g></svg>
