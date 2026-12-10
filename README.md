@@ -1,11 +1,13 @@
 # EEG/EMG Foundation Challenge 2026
 
-<picture>
-<source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-standings-2026-mobile.svg">
-<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-standings-2026.svg" width="1080" alt="NeurIPS 2026 Brain and Body Workshop. KU_MAILAB won Yneuro’s Best all-round performance award. The team placed in the top 3.0% in EEG-to-Image (5 of 168 teams), top 4.3% in BCI Decoding (13 of 299), and top 5.8% in Sleep Onset Detection (12 of 206).">
-</picture>
+## Award winner · Best all-round performance
 
-**Yneuro’s Best all-round performance award.** KU_MAILAB placed in the **top 6% in each of the three EEG tracks**.
+**KU_MAILAB won Yneuro’s US$2,000 cross-track award** and placed in the **top 6% in each of the three EEG tracks**. [Award criteria](https://neural-interfaces26.github.io/prizes.html) · [NeurIPS 2026 workshop · Foundation Models for the Brain and Body](https://brainbodyfm-workshop.github.io/)
+
+<picture>
+<source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-highlights-2026-mobile.svg">
+<img src="https://raw.githubusercontent.com/KU-MAILAB-Challenges/.github/main/profile/assets/challenge-highlights-2026.svg" width="1080" alt="NeurIPS 2026 Foundation Models for the Brain and Body workshop. KU_MAILAB won Yneuro’s US$2,000 Best all-round performance award. The team placed in the top 3.0% in EEG-to-Image (5 of 168 teams), top 4.3% in BCI Decoding (13 of 299), and top 5.8% in Sleep Onset Detection (12 of 206).">
+</picture>
 
 We adapted two MAILAB models for the challenge, **SRT** for EEG-to-image retrieval and **JMNet** for cross-session BCI decoding. Our third entry predicted sleep onset from wearable EEG.
 
