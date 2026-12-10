@@ -24,25 +24,31 @@ Yneuro, Inria and UC San Diego hosted the challenge. The track prize sponsors we
 
 Team ranks follow the organizer-issued award certificate. The public board lists entries by participant and includes the Track 1 result under `jmokim`. The track READMEs report public-split and local validation scores. [Sealed leaderboard scores](https://github.com/neural-interfaces26/neural-interfaces26.github.io/blob/5655fa5a159fa269ef9944440ccd34c825208c71/exports/leaderboard/leaderboard.csv)
 
-## Methods and lab contributions
+## Tracks and methods
 
-### Track 1 · EEG-to-Image with SRT
+### Track 1 · EEG-to-Image Retrieval
 
-We adapted MAILAB’s **Semantic Region-aware Transformer (SRT)** from [SeeEEG (ICCV Workshops 2025)](https://doi.org/10.1109/ICCVW69036.2025.00506) to the 32-channel Alljoined montage. SRT, CogCap and four REVE models learn to align EEG with DINOv2 image embeddings using device-aligned THINGS-EEG2 as additional training data. A same-participant push-apart penalty discourages clustering by participant.
+Rank candidate images from a single EEG epoch. The sealed task uses both new participants and unseen images. [Official task](https://neural-interfaces26.github.io/tracks.html#track-1)
 
-[Method figure](tracks/track1_1056499/README.md#method) &emsp; [SRT implementation](tracks/track1_1056499/src/train/srt_track1.py) &emsp; [Audit results by encoder](tracks/track1_1056499/README.md#reproduction-check-2026-11-28)
+<a href="tracks/track1_1056499/figures/eeg-image-method.png"><img src="tracks/track1_1056499/figures/eeg-image-method.png" width="760" alt="KU_MAILAB Track 1 method. Six EEG encoders, including SRT, align Alljoined and THINGS-EEG2 trials with DINOv2 image embeddings. Inference combines the six normalized outputs for image retrieval."></a>
 
-### Track 2 · BCI Decoding with JMNet
+We adapted MAILAB’s **SRT** to the 32-channel Alljoined montage and ensembled it with CogCap and four REVE models. Training used device-aligned THINGS-EEG2 and a contrastive objective with a same-participant push-apart penalty. [SeeEEG paper](https://doi.org/10.1109/ICCVW69036.2025.00506) · [Track README](tracks/track1_1056499/README.md#method) · [SRT implementation](tracks/track1_1056499/src/train/srt_track1.py)
 
-**JMNet** uses a learnable Morlet filter bank and local and global convolutional branches from [Kim et al. (Expert Systems with Applications, 2024)](https://doi.org/10.1016/j.eswa.2024.123975). JMNet contributes to both causal alignment paths and supplies three of the four expert models for each recognized participant. The ensemble adapts online to incoming PROTEUS windows without evaluation labels.
+### Track 2 · Cross-Session BCI Decoding
 
-[Method and JMNet figure](tracks/track2_1063077/README.md#method) &emsp; [JMNet implementation](tracks/track2_1063077/src/train/backbone/zoo.py#L102) &emsp; [Audit checks](tracks/track2_1063077/README.md#4-how-to-verify)
+Decode motor imagery, mental subtraction or word generation from PROTEUS EEG across later sessions and new participants. [Official task](https://neural-interfaces26.github.io/tracks.html#track-2)
+
+<a href="tracks/track2_1063077/figures/jmnet-backbone.png"><img src="tracks/track2_1063077/figures/jmnet-backbone.png" width="760" alt="JMNet backbone used by KU_MAILAB in Track 2. Learnable wavelet filters feed parallel local and global feature branches for three-class EEG decoding."></a>
+
+MAILAB’s **JMNet** supplied models for both causal alignment paths and three of the four personal experts used for each recognized participant. The wider ensemble adapts online without evaluation labels. [JMNet paper](https://doi.org/10.1016/j.eswa.2024.123975) · [Track README](tracks/track2_1063077/README.md#method) · [JMNet implementation](tracks/track2_1063077/src/train/backbone/zoo.py#L102)
 
 ### Track 3 · Sleep Onset Prediction
 
-We pretrained on public polysomnography (PSG) recordings mapped to Muse-like channels and fine-tuned on wearable EEG. Twelve models cover the last minute, several minutes of context and the full observed stream. Every five seconds the system pools and calibrates the time-to-first-N2 distributions and reports a weighted median.
+Estimate the seconds remaining until the first N2 sleep epoch from a stream of four-channel wearable EEG. [Official task](https://neural-interfaces26.github.io/tracks.html#track-3)
 
-[Method figure](tracks/track3_1063496/README.md#1-method) &emsp; [Training and packaging](tracks/track3_1063496/README.md#3-rebuilding-the-submission)
+<a href="tracks/track3_1063496/figures/sleep-onset-method.png"><img src="tracks/track3_1063496/figures/sleep-onset-method.png" width="760" alt="KU_MAILAB Track 3 method. Encoders pretrained on public polysomnography transfer to Muse EEG. Models using different spans of EEG predict time-to-N2 distributions, which are pooled to produce a weighted median."></a>
+
+We transferred encoders from public polysomnography to Muse EEG. The 12-model ensemble combines recent windows, longer context and the full observed stream to report a weighted median every five seconds. [Track README](tracks/track3_1063496/README.md#1-method) · [Training and packaging](tracks/track3_1063496/README.md#3-rebuilding-the-submission)
 
 ## Run or audit the code
 
