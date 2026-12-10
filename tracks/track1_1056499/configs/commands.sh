@@ -46,5 +46,5 @@ cd ../..
 # 4. submission ZIP, checks on the public split, official benchopt replay
 python src/submission/build_final.py --models "$MODELS" --data "$DATA" --out build --name jm_ens6t2 \
   --members "cogcap=cogcap+things2__base__rep3_t2*,srt=srt+things2__*,reve=reve+things2__base__rep3_lr_enc0.0001_t2*,reve2=reve+things2__base__rep3_lr_enc0.0002_*,reve3=reve+things2__base__rep3_lr_enc0.0003_*,reve4=reve+things2__base__rep3_lr_enc0.0001_unnorm1_*"
-python src/submission/test_submission.py --zip build/jm_ens6t2.zip --ref build/ref.pt --data "$DATA" --official "$KIT/benchmark_utils/metrics.py"
+python src/submission/test_submission.py --zip build/jm_ens6t2.zip --ref build/ref.pt --data "$DATA" --official "$KIT/benchmark_utils/metrics.py" --trust-local-artifacts
 # PYB=<bin folder of the inference environment> bash src/submission/replay_official.sh build/jm_ens6t2.zip 0

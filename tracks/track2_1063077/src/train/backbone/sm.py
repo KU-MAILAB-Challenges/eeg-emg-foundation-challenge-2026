@@ -24,7 +24,7 @@ Inference variants (causal, label-free, state reset per session; on the same wei
 results: results/sim/<ds>/sm_<flags>__<infer>/screen_k<k>/<round>/
   python sm.py worker --tag T [--stage fast|main] [--trains a,b,...]
 """
-import argparse, copy, json, os, shutil, socket, sys, time, traceback
+import argparse, copy, json, os, shutil, socket, sys, tempfile, time, traceback
 from pathlib import Path
 import numpy as np, torch, torch.nn as nn, torch.nn.functional as F
 HERE = Path(__file__).resolve().parent
@@ -411,6 +411,12 @@ def worker(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("--tag", required=True)
     ap.add_argument("--stage", default="fast"); ap.add_argument("--trains", default=",".join(TRAINS))
-    ap.add_argument("--data", default=str(B.ROOT / "results")); ap.add_argument("--tmp", default="/tmp/sm_tmp_" + socket.gethostname())
+    ap.add_argument("--data", default=str(B.ROOT / "results")); ap.add_argument("--tmp", help="Use this work directory instead of a private temporary directory")
     a = ap.parse_args()
-    if a.cmd == "worker": worker(a)
+    if a.cmd == "worker":
+        if a.tmp is None:
+            with tempfile.TemporaryDirectory(prefix="sm-") as work:
+                a.tmp = work
+                worker(a)
+        else:
+            worker(a)

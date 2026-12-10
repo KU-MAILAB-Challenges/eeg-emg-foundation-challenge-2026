@@ -45,7 +45,7 @@ We pretrained on public PSG recordings with Muse-like channels and fine-tuned on
 
 ## Run or audit the code
 
-Each track has its own source, configurations, environment requirements and a manifest. **The repository contains no EEG recordings or model checkpoints.** The original training and audit records are documented with the track instructions.
+Each track has its own source, configurations, environment requirements and a manifest. **The repository contains no EEG recordings or model checkpoints.** The original training and audit records are documented with the track instructions. Use trusted local checkpoints and submission packages for replay.
 
 | Track | Run instructions | What you need |
 | --- | --- | --- |

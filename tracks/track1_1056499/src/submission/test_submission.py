@@ -1,6 +1,6 @@
 """Checks of the built submission ZIP on public data (no benchopt needed; the official replay is replay_official.sh).
 
-  python test_submission.py --zip <zip> --ref <ref.pt> --data <cache dir> [--gpu 0]
+  python test_submission.py --zip <zip> --ref <ref.pt> --data <cache dir> --official <metrics.py> --trust-local-artifacts
 
 The ZIP is extracted into a fresh folder and loaded through the same entry point the worker uses (Solver().load_model(meta) ->
 model.predict(X)); a stub replaces benchmark_utils.base_solver so that nothing but the ZIP content is imported.
@@ -14,6 +14,7 @@ model.predict(X)); a stub replaces benchmark_utils.base_solver so that nothing b
 import argparse
 import importlib.util
 import json
+import stat
 import sys
 import tempfile
 import time
@@ -30,7 +31,11 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--zip", required=True); ap.add_argument("--ref", required=True); ap.add_argument("--data", required=True)
 ap.add_argument("--official", required=True, help="path to benchmark_utils/metrics.py of the competition kit")
 ap.add_argument("--quick", type=int, default=0)
+ap.add_argument("--trust-local-artifacts", action="store_true",
+                help="Confirm that the submission ZIP, reference checkpoint and metrics code are trusted")
 a = ap.parse_args()
+if not a.trust_local_artifacts:
+    ap.error("Only run this check with a trusted ZIP, checkpoint and metrics file. Confirm with --trust-local-artifacts.")
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 D = Path(a.data); OK = []
 
@@ -39,11 +44,27 @@ def check(name, ok, msg):
     OK.append((name, bool(ok))); print(f"[{'PASS' if ok else 'FAIL'}] {name}: {msg}", flush=True)
 
 
+def extract_package(package_path, work):
+    with zipfile.ZipFile(package_path) as package:
+        names = set()
+        for entry in package.infolist():
+            name = entry.filename
+            kind = stat.S_IFMT(entry.external_attr >> 16)
+            if (name in ("", ".", "..") or "/" in name or "\\" in name or ":" in name
+                    or name in names or kind not in (0, stat.S_IFREG)):
+                raise ValueError(f"Unsupported submission ZIP entry: {name!r}")
+            names.add(name)
+        if sorted(name for name in names if name.endswith(".py")) != ["submission.py"]:
+            raise ValueError("The archive must contain only one Python file, submission.py.")
+        package.extractall(work)
+        return sorted(names)
+
+
 # ---- load exactly like the worker: only the ZIP content + a stub of the base class
-work = Path(tempfile.mkdtemp(prefix="jm_sub_", dir=str(Path(a.zip).parent))); zipfile.ZipFile(a.zip).extractall(work)
-names_in_zip = [i.filename for i in zipfile.ZipFile(a.zip).infolist()]
-check("T0 zip layout", "submission.py" in names_in_zip and all("/" not in n for n in names_in_zip) and sum(n.endswith(".py") for n in names_in_zip) == 1,
-      f"{names_in_zip}")
+work_directory = tempfile.TemporaryDirectory(prefix="jm_sub_")
+work = Path(work_directory.name)
+names_in_zip = extract_package(a.zip, work)
+check("T0 zip layout", True, f"{names_in_zip}")
 bu = types.ModuleType("benchmark_utils"); bs = types.ModuleType("benchmark_utils.base_solver")
 
 

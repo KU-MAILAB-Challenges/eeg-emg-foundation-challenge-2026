@@ -22,7 +22,7 @@ methods
 results: results/sim/<ds>/dg_<bb>_<method>/screen_k<k>/<round>/      queue/claims: results/dg/
   python dg.py worker --tag NAME [--stage fast|main] [--bbs jmnet] [--methods ...]
 """
-import argparse, copy, json, os, re, shutil, socket, sys, time, traceback
+import argparse, copy, json, os, re, shutil, socket, sys, tempfile, time, traceback
 from pathlib import Path
 import numpy as np, torch, torch.nn as nn, torch.nn.functional as F
 HERE = Path(__file__).resolve().parent
@@ -381,7 +381,13 @@ def worker(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("--tag", required=True)
     ap.add_argument("--stage", default="fast"); ap.add_argument("--bbs", default="jmnet"); ap.add_argument("--methods", default=",".join(METHODS + METHODS_B))
-    ap.add_argument("--data", default=str(B.ROOT / "results")); ap.add_argument("--tmp", default="/tmp/dg_tmp_" + socket.gethostname())
+    ap.add_argument("--data", default=str(B.ROOT / "results")); ap.add_argument("--tmp", help="Use this work directory instead of a private temporary directory")
     ap.add_argument("--gen-steps", type=int, default=15000); ap.add_argument("--only-gen", action="store_true"); ap.add_argument("--no-gen", action="store_true")
     a = ap.parse_args()
-    if a.cmd == "worker": worker(a)
+    if a.cmd == "worker":
+        if a.tmp is None:
+            with tempfile.TemporaryDirectory(prefix="dg-") as work:
+                a.tmp = work
+                worker(a)
+        else:
+            worker(a)
