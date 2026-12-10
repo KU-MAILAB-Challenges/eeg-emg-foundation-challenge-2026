@@ -4,6 +4,8 @@ Submitted ZIP: `jm_ens6t2_20261115.zip` (sha256 `47a7e73418ed48dd5501c5cb22da626
 The model is an ensemble of six networks. Each maps a 32-channel x 120-sample window to a 1536-d vector; the six
 L2-normalised outputs are summed with equal weights.
 
+The [SRT member](src/train/srt_track1.py) adapts the Semantic Region-aware Transformer from [SeeEEG (ICCV Workshops 2025)](https://doi.org/10.1109/ICCVW69036.2025.00506). It groups the 32 Alljoined electrodes into 13 nonempty regions and projects the electrode- and region-level representation into the competition’s DINOv2 image space.
+
 ## Folder layout
 
 | Path | Contents |
