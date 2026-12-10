@@ -55,7 +55,38 @@ cp "$B/src/part5_wgk/src/track2_lcm/pkg_lcm_wgk.py" "$W/lcm_wgk.py"
 
 # ---- Part 6: support tables (one RTX 3090, 2 threads; 2026-11-17, 2,023 s), the base code run unchanged on a folder made from the base R5a2 ZIP
 R5A2=${R5A2:-$JM/deliverables/PROTEUS_final_v4a_p1a_r5a2_fast.zip}; T=$W/seedtab; mkdir -p "$T"     # R5A2 = output of step 6 of the base pipeline
-$PY -c "import zipfile,sys;z=zipfile.ZipFile(sys.argv[1]);[open(sys.argv[2]+'/'+n,'wb').write(z.read(n)) for n in z.namelist() if n not in ('final_route.pt','ident_tables.npz','README.md')]" "$R5A2" "$T"
+"$PY" - "$R5A2" "$T" <<'PYTHON'
+import shutil
+import stat
+import sys
+from pathlib import Path
+from zipfile import ZipFile
+
+source, target = map(Path, sys.argv[1:])
+if target.is_symlink():
+    raise ValueError("The seed-table work directory must not be a symlink.")
+
+skip = {"final_route.pt", "ident_tables.npz", "README.md"}
+with ZipFile(source) as package:
+    names = set()
+    for entry in package.infolist():
+        name = entry.filename
+        kind = stat.S_IFMT(entry.external_attr >> 16)
+        if (
+            name in ("", ".", "..")
+            or "/" in name
+            or "\\" in name
+            or ":" in name
+            or name in names
+            or kind not in (0, stat.S_IFREG)
+            or (target / name).is_symlink()
+        ):
+            raise ValueError(f"Unsupported base package entry: {name!r}")
+        names.add(name)
+    for name in sorted(names - skip):
+        with package.open(name) as incoming, (target / name).open("wb") as outgoing:
+            shutil.copyfileobj(incoming, outgoing)
+PYTHON
 ( cd "$T" && env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 CUDA_VISIBLE_DEVICES=$GPU $PY -B "$JM/backbone/final_pack7.py" tables --round all --k 0 --out "$T" --alpha 0 --feats "$T/feats.npz" )
 # expected: seedtab/final_route.pt 20e4da0b…; its seed_* keys = the ZIP's final_route.pt seed_* (seed_F bit-equal)
 
