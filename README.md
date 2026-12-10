@@ -7,7 +7,7 @@
 
 **Yneuro’s Best all-round performance award.** KU_MAILAB placed in the **top 6% in each of the three EEG tracks**.
 
-We entered the three EEG tracks. The tasks were retrieving viewed images from Alljoined EEG, decoding three mental commands across PROTEUS recording sessions, and predicting the time to N2 sleep from wearable Muse EEG.
+We adapted two MAILAB models for the challenge, **SRT** for EEG-to-image retrieval and **JMNet** for cross-session BCI decoding. Our third entry predicted sleep onset from wearable EEG.
 
 [Official&nbsp;challenge](https://neural-interfaces26.github.io/)&emsp;[Tracks&nbsp;and&nbsp;data](https://neural-interfaces26.github.io/tracks)&emsp;[Awards](https://neural-interfaces26.github.io/prizes)&emsp;[Competition&nbsp;kit](https://github.com/neural-interfaces26/2026-competition)&emsp;[2025&nbsp;team&nbsp;repository](https://github.com/KU-MAILAB-Challenges/eeg-foundation-challenge-2025)
 
@@ -19,18 +19,27 @@ We entered the three EEG tracks. The tasks were retrieving viewed images from Al
 | [BCI Decoding](tracks/track2_1063077/) | **Top 4.3%** (13/299) | **75.74%** cell-mean balanced accuracy in local validation of the 53-member ensemble with personal heads |
 | [Sleep Onset Detection](tracks/track3_1063496/) | **Top 5.8%** (12/206) | **32.07 s** weighted binned mean absolute error on the sealed evaluation |
 
-The organizer’s award certificate records the team ranks. The [sealed leaderboard](https://neural-interfaces26.github.io/leaderboard.html) supplies the team counts, with each team counted once per track and the Track 1 entry under `jmokim` grouped with KU_MAILAB. Percentages are rank divided by the number of ranked teams. The three scores above use the evaluation settings shown in the table.
+The organizer’s award certificate records the team ranks. The [sealed leaderboard](https://neural-interfaces26.github.io/leaderboard.html) supplies the team counts, with each team counted once per track and the Track 1 entry under `jmokim` grouped with KU_MAILAB. Percentages are rank divided by the number of ranked teams. The scores in the table describe different evaluation settings.
 
-## Methods
+## Methods and lab contributions
 
-<picture>
-<source media="(max-width: 640px)" srcset="https://github.com/KU-MAILAB-Challenges/eeg-emg-foundation-challenge-2026/raw/main/docs/assets/method-overview-mobile.svg">
-<img src="docs/assets/method-overview.svg" width="860" alt="Three EEG decoding pipelines. Track 1 aligns a six-encoder ensemble to image embeddings. Track 2 uses causal alignment and personal experts to decode commands. Track 3 adapts public PSG models to Muse, then pools distributions to predict time to N2.">
-</picture>
+### Track 1 · EEG-to-Image with SRT
 
-- **Track 1 · EEG-to-Image.** We mapped auxiliary THINGS-EEG2 training windows into the Alljoined device space, then trained six EEG encoders (CogCap, SRT and four REVE variants) to predict DINOv2 image embeddings. The ensemble ranks candidate images from one EEG window. The audit rebuild with the original map reached **51.7% top-5** on the same public split. [Method and checks](tracks/track1_1056499/README.md#reproduction-check-2026-11-28)
-- **Track 2 · BCI Decoding.** We used two causal alignment methods and label-free session adaptation on PROTEUS. A 79-member base ensemble combines general models with routing to participant-specific experts. The final package adds FBCNetLF, path-signature, RawHead v2 and relabel-gate components. The audit rebuild matched **99.96% of the submitted model’s decisions** on public training windows. [Pipeline and checks](tracks/track2_1063077/README.md#4-how-to-verify)
-- **Track 3 · Sleep Onset Detection.** We pretrained on public PSG recordings with Muse-like channels and fine-tuned on wearable Muse EEG. Twelve models use 60-second windows, context heads on frozen encoders, or the full observed stream. Every five seconds the ensemble pools and calibrates time-to-first-N2 distributions, then takes their weighted median. [Training and inference](tracks/track3_1063496/README.md#1-method)
+The **Semantic Region-aware Transformer (SRT)** from [SeeEEG (ICCV Workshops 2025)](https://doi.org/10.1109/ICCVW69036.2025.00506) combines electrode- and region-level representations. We adapted its regional grouping to the 32-channel Alljoined montage and trained it to predict DINOv2 image embeddings, using device-aligned THINGS-EEG2 as auxiliary training data. The submission pools the normalized predictions of six equally weighted encoders (one SRT, one CogCap and four REVE variants).
+
+[SRT implementation](tracks/track1_1056499/src/train/srt_track1.py) &emsp; [Audit results by encoder](tracks/track1_1056499/README.md#reproduction-check-2026-11-28)
+
+### Track 2 · BCI Decoding with JMNet
+
+**JMNet** uses a learnable Morlet filter bank and local and global convolutional branches from [Kim et al. (Expert Systems with Applications, 2024)](https://doi.org/10.1016/j.eswa.2024.123975). We used JMNet variants on both causal alignment paths (Euclidean and log-Euclidean) of the 79-member base ensemble. JMNet also supplied three of the four personalized expert models trained for each training participant. At inference, the pipeline adapts to incoming PROTEUS windows without labels and routes recognized participants to their experts.
+
+[JMNet implementation](tracks/track2_1063077/src/train/backbone/zoo.py#L102) &emsp; [Pipeline and audit checks](tracks/track2_1063077/README.md#4-how-to-verify)
+
+### Track 3 · Sleep Onset Detection
+
+We pretrained on public PSG recordings with Muse-like channels and fine-tuned on wearable Muse EEG. Twelve models capture local EEG state, several minutes of context, or the full observed stream. Every five seconds the system pools and calibrates the time-to-first-N2 distributions, then reports their weighted median.
+
+[Training and inference](tracks/track3_1063496/README.md#1-method)
 
 ## Run or audit the code
 
