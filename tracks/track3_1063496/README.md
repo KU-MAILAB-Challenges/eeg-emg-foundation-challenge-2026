@@ -2,9 +2,15 @@
 
 **12th on the award certificate** · **32.07 s** sealed seen/unseen macro weighted binned mean absolute error (W-bMAE) · submission **1063496**
 
-## Method
+## Task and data
 
-Estimate the time remaining until the first N2 sleep epoch, updating the prediction as each five-second window of wearable EEG arrives. [Official task](https://neural-interfaces26.github.io/tracks.html#track-3)
+Predict the seconds remaining to the first N2 sleep epoch as five-second chunks of four-channel Muse EEG arrive. The evaluation uses new nights from seen and unseen participants.
+
+<a href="https://neural-interfaces26.github.io/tracks.html#track-3"><img src="figures/official-task.jpg" width="640" alt="Organizer diagram showing wearable Muse EEG and time to the first N2 sleep epoch."></a>
+
+[Official track](https://neural-interfaces26.github.io/tracks.html#track-3) · [Interaxon 2026 Muse](https://nemar.org/dataset/nm000287)
+
+## Method
 
 [![Award presentation overview showing PSG-to-Muse transfer, three temporal scales and probabilistic time-to-N2 prediction.](figures/sleep-onset-method.png)](figures/sleep-onset-method.png)
 
@@ -31,7 +37,7 @@ source environment/env.sh
 cd "$T3_ROOT"
 ```
 
-Prepare [Muse v1.0.0](https://nemar.org/dataexplorer/detail?dataset_id=nm000287) in the kit and build the Muse and PSG caches.
+Prepare [Muse v1.0.0](https://nemar.org/dataset/nm000287) in the kit and build the Muse and PSG caches.
 
 ```bash
 python -m pip install nemar-py==0.3.3

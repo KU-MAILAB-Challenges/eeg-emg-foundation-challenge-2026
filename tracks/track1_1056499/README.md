@@ -2,9 +2,15 @@
 
 **5th on the award certificate** · **0.001368** subject-aggregated top-5 on the sealed leaderboard · submission **1056499**
 
-## Method
+## Task and data
 
-Rank candidate images from a single EEG epoch. The sealed evaluation uses unseen participants and images. [Official task](https://neural-interfaces26.github.io/tracks.html#track-1)
+Rank candidate images from a single 32-channel Alljoined-1.6M EEG epoch. The sealed evaluation holds out both participants and images. Our training also uses THINGS-EEG2.
+
+<a href="https://neural-interfaces26.github.io/tracks.html#track-1"><img src="figures/official-task.jpg" width="640" alt="Organizer diagram showing a single EEG epoch, the candidate image gallery and top-5 retrieval."></a>
+
+[Official track](https://neural-interfaces26.github.io/tracks.html#track-1) · [Alljoined-1.6M](https://nemar.org/dataset/nm000134) · [THINGS-EEG2](https://nemar.org/dataset/nm000232)
+
+## Method
 
 [![Award presentation overview showing device alignment, the six EEG encoders, the training objective and top-5 retrieval.](figures/eeg-image-method.png)](figures/eeg-image-method.png)
 

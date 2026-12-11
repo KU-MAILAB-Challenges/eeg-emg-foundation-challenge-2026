@@ -2,9 +2,15 @@
 
 **13th on the award certificate** · **0.839** cell-mean balanced accuracy on the sealed leaderboard · submission **1063077**
 
-## Method
+## Task and data
 
-Classify motor imagery, mental subtraction or word generation from four-second PROTEUS EEG windows across later sessions and new participants. [Official task](https://neural-interfaces26.github.io/tracks.html#track-2)
+Decode three cued commands from four-second PROTEUS EEG windows: motor imagery, mental subtraction and word generation. The evaluation covers later sessions and new participants.
+
+<a href="https://neural-interfaces26.github.io/tracks.html#track-2"><img src="figures/official-task.jpg" width="640" alt="Organizer diagram showing PROTEUS EEG from a later session and the three BCI commands."></a>
+
+[Official track](https://neural-interfaces26.github.io/tracks.html#track-2) · [PROTEUS](https://nemar.org/dataset/nm000290)
+
+## Method
 
 [![Award presentation overview showing the paired alignment paths, weighted ensemble, session adaptation and participant-aware routing.](figures/bci-method.png)](figures/bci-method.png)
 
@@ -13,7 +19,7 @@ Classify motor imagery, mental subtraction or word generation from four-second P
 
 ## Commands
 
-Prepare the [base environment](environment/README.md), the [extension environment](ext/environment/README.md) and public [PROTEUS](https://doi.org/10.82901/nemar.nm000290). Place the competition kit at `src/train/2026-competition` on commit `442edcd`. The NeuralBench config points `DATA_DIR`, `CACHE_DIR` and `SAVE_DIR` to the data, cache and results directories under `src/train`.
+Prepare the [base environment](environment/README.md), the [extension environment](ext/environment/README.md) and public [PROTEUS](https://nemar.org/dataset/nm000290). Place the competition kit at `src/train/2026-competition` on commit `442edcd`. The NeuralBench config points `DATA_DIR`, `CACHE_DIR` and `SAVE_DIR` to the data, cache and results directories under `src/train`.
 
 From this track folder, run the base stage followed by the extension.
 
