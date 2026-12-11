@@ -6,13 +6,13 @@
 
 Predict the seconds remaining to the first N2 sleep epoch as five-second chunks of four-channel Muse EEG arrive. The evaluation uses new nights from seen and unseen participants.
 
-<a href="https://neural-interfaces26.github.io/tracks.html#track-3"><img src="figures/official-task.jpg" width="640" alt="Organizer diagram showing wearable Muse EEG and time to the first N2 sleep epoch."></a>
+<a href="https://neural-interfaces26.github.io/tracks.html#track-3"><img src="figures/official-task.png" width="760" alt="Organizer diagram showing wearable Muse EEG and time to the first N2 sleep epoch."></a>
 
-[Official track](https://neural-interfaces26.github.io/tracks.html#track-3) · [Interaxon 2026 Muse](https://nemar.org/dataset/nm000287)
+[Official task and animation](https://neural-interfaces26.github.io/tracks.html#track-3) · [Interaxon 2026 Muse](https://nemar.org/dataset/nm000287)
 
 ## Method
 
-[![Award presentation overview showing PSG-to-Muse transfer, three temporal scales and probabilistic time-to-N2 prediction.](figures/sleep-onset-method.png)](figures/sleep-onset-method.png)
+<a href="figures/sleep-onset-method.png"><img src="figures/sleep-onset-method.png" width="760" alt="Award presentation overview showing PSG-to-Muse transfer, three temporal scales and probabilistic time-to-N2 prediction."></a>
 
 - **Transfer.** Pretrain EEG encoders on PhysioNet 2018 and HMC polysomnography mapped to Muse-like channels. Fine-tune them on Muse EEG and train causal context heads.
 - **Ensemble.** Combine two models for the last minute, nine heads for longer context and one GRU for the observed stream.

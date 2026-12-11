@@ -6,13 +6,13 @@
 
 Decode three cued commands from four-second PROTEUS EEG windows: motor imagery, mental subtraction and word generation. The evaluation covers later sessions and new participants.
 
-<a href="https://neural-interfaces26.github.io/tracks.html#track-2"><img src="figures/official-task.jpg" width="640" alt="Organizer diagram showing PROTEUS EEG from a later session and the three BCI commands."></a>
+<a href="https://neural-interfaces26.github.io/tracks.html#track-2"><img src="figures/official-task.png" width="760" alt="Organizer diagram showing PROTEUS EEG from a later session and the three BCI commands."></a>
 
-[Official track](https://neural-interfaces26.github.io/tracks.html#track-2) · [PROTEUS](https://nemar.org/dataset/nm000290)
+[Official task and animation](https://neural-interfaces26.github.io/tracks.html#track-2) · [PROTEUS](https://nemar.org/dataset/nm000290)
 
 ## Method
 
-[![Award presentation overview showing the paired alignment paths, weighted ensemble, session adaptation and participant-aware routing.](figures/bci-method.png)](figures/bci-method.png)
+<a href="figures/bci-method.png"><img src="figures/bci-method.png" width="760" alt="Award presentation overview showing the paired alignment paths, weighted ensemble, session adaptation and participant-aware routing."></a>
 
 - **Align and decode.** Classifiers on Euclidean and log-Euclidean alignment paths vote across model families. MAILAB’s JMNet contributes to both paths. [JMNet architecture](figures/jmnet-backbone.png) · [Paper](https://doi.org/10.1016/j.eswa.2024.123975)
 - **Adapt and route.** The ensemble updates on incoming EEG without evaluation labels. Recognized participants receive a mix of the general ensemble and their personal experts. Public-training features and labels initialize their session heads. [Submitted data and method declaration](ext/configs/zip/README_package.md#c-data-and-method-declaration)

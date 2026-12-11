@@ -6,13 +6,13 @@
 
 Rank candidate images from a single 32-channel Alljoined-1.6M EEG epoch. The sealed evaluation holds out both participants and images. Our training also uses THINGS-EEG2.
 
-<a href="https://neural-interfaces26.github.io/tracks.html#track-1"><img src="figures/official-task.jpg" width="640" alt="Organizer diagram showing a single EEG epoch, the candidate image gallery and top-5 retrieval."></a>
+<a href="https://neural-interfaces26.github.io/tracks.html#track-1"><img src="figures/official-task.png" width="760" alt="Organizer diagram showing a single EEG epoch, the candidate image gallery and top-5 retrieval."></a>
 
-[Official track](https://neural-interfaces26.github.io/tracks.html#track-1) · [Alljoined-1.6M](https://nemar.org/dataset/nm000134) · [THINGS-EEG2](https://nemar.org/dataset/nm000232)
+[Official task and animation](https://neural-interfaces26.github.io/tracks.html#track-1) · [Alljoined-1.6M](https://nemar.org/dataset/nm000134) · [THINGS-EEG2](https://nemar.org/dataset/nm000232)
 
 ## Method
 
-[![Award presentation overview showing device alignment, the six EEG encoders, the training objective and top-5 retrieval.](figures/eeg-image-method.png)](figures/eeg-image-method.png)
+<a href="figures/eeg-image-method.png"><img src="figures/eeg-image-method.png" width="760" alt="Award presentation overview showing device alignment, the six EEG encoders, the training objective and top-5 retrieval."></a>
 
 - **Training.** Align THINGS-EEG2 to the 32-channel Alljoined montage and train each encoder against DINOv2 image embeddings. The loss discourages embeddings of different images from clustering by participant.
 - **Retrieval.** Normalize and sum embeddings from CogCap, MAILAB’s SRT and four REVE models, then rank images by cosine similarity. [SRT implementation](src/train/srt_track1.py) · [SeeEEG paper](https://doi.org/10.1109/ICCVW69036.2025.00506)

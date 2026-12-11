@@ -52,8 +52,16 @@ Follow the track instructions to prepare the datasets, train the models and buil
 
 [Jun-&#8288;Mo&nbsp;Kim](https://www.linkedin.com/in/jun-mo-kim-2b7163202/)&nbsp;(team&nbsp;lead)&emsp;[WooHyuk&nbsp;Choi](https://www.linkedin.com/in/woohyeok-choi-91b725285/)&emsp;[Yebin&nbsp;Choi](https://www.linkedin.com/in/yebin-choi-51601b30a/)&emsp;[Chang-&#8288;Min&nbsp;Lee](https://www.linkedin.com/in/changmin-lee-brightjade/)&emsp;[Nayun&nbsp;Kim](https://www.linkedin.com/in/nayun-kim-nk/)&emsp;[Doeun&nbsp;Choi](https://www.linkedin.com/in/choidoeun/)
 
-## Citation and third-party sources
+## References
 
-Cite [Neural Interfaces 2026](https://neural-interfaces26.github.io/) and the data and model sources listed in each track manifest. See the [third-party notes](docs/third-party.md) for versions and terms.
+[Official challenge](https://neural-interfaces26.github.io/) · [Tracks, data and task illustrations](https://neural-interfaces26.github.io/tracks.html) · [Competition kit](https://github.com/neural-interfaces26/2026-competition)
+
+| Track | Datasets | Method references |
+| --- | --- | --- |
+| EEG-to-Image | [Alljoined-1.6M](https://nemar.org/dataset/nm000134), [THINGS-EEG2](https://nemar.org/dataset/nm000232) | [SeeEEG (SRT)](https://doi.org/10.1109/ICCVW69036.2025.00506), [CognitionCapturer (CogCap)](https://doi.org/10.1609/aaai.v39i13.33587), [REVE](https://proceedings.neurips.cc/paper_files/paper/2025/hash/20a917f77773ac0fa8bea2bdd6606b66-Abstract-Conference.html), [DINOv2](https://arxiv.org/abs/2304.07193) |
+| Cross-Session BCI | [PROTEUS](https://nemar.org/dataset/nm000290) | [Kim et al. (JMNet)](https://doi.org/10.1016/j.eswa.2024.123975) |
+| Sleep Onset | [Muse](https://nemar.org/dataset/nm000287), [PhysioNet 2018](https://physionet.org/content/challenge-2018/1.0.0/), [HMC Sleep Staging](https://physionet.org/content/hmc-sleep-staging/1.1/) | [AttnSleep](https://doi.org/10.1109/TNSRE.2021.3076234), [EEGNeX](https://braindecode.org/2.0/generated/braindecode.models.EEGNeX.html), [track manifest](tracks/track3_1063496/manifest.csv) |
+
+[Third-party versions and terms](docs/third-party.md)
 
 [2025 team repository](https://github.com/KU-MAILAB-Challenges/eeg-foundation-challenge-2025)
